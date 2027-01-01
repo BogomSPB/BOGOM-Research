@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Right prediction, wrong sign · BOGOM Research</title><meta name="citation_language" content="en"><meta name="citation_title" content="Right prediction, wrong sign"><link rel="alternate" type="application/pdf" href="model.en.pdf"><link rel="alternate" type="application/x-bibtex" href="references.bib"><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/print.css"></head>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>Right prediction, wrong sign · BOGOM Research</title><meta name="citation_language" content="en"><meta name="citation_title" content="Right prediction, wrong sign"><link rel="alternate" type="application/pdf" href="model.en.pdf"><link rel="alternate" type="application/x-bibtex" href="references.bib"><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/print.css"></head>
     <body class="model"><nav><a href="read.ru.html" hreflang="ru">RU</a><a class="bib" href="references.bib">BibTeX</a><a href="model.en.pdf">Open PDF</a></nav><main><article id="s1"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>World models &nbsp; / &nbsp; IV · EN</div></header>
          <div class="papertext">
 <h1>Right prediction, wrong sign</h1><p class="by"><b>Research questions — Andrey Viktorovich Kuznetsov</b> · <a class="orcid" rel="noopener noreferrer" href="https://orcid.org/0009-0006-2369-7949">ORCID 0009-0006-2369-7949</a><br>Research and text by ChatGPT and AI agents · 01.01.2027</p>
@@ -16,7 +16,7 @@
 <h3>Why inspect the command?</h3>
 <p>A command can test how the instrument responds while leaving an upstream transformation unexamined. The experiment separates the two questions by measuring response error and sign error on the same objects.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>01 &nbsp; / &nbsp; 08</strong></footer></article><article id="s2"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>World models &nbsp; / &nbsp; IV · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>01 &nbsp; / &nbsp; 08</strong></footer></article><article id="s2"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>World models &nbsp; / &nbsp; IV · EN</div></header>
          <div class="papertext">
 <h2><span>02</span>What the program observes</h2>
 <p>Write x for the original vector, d for the command and y for the reading. A hidden channel B first transforms x. The command d is added to the result. A linear observation channel A then produces the reading.</p>
@@ -30,7 +30,7 @@
 <div class="eq">A = D(I + 0.24S) &nbsp; &nbsp; B = −(1 − ρ)(I − ρW)⁻¹</div>
 <p>D is positive diagonal. S shifts coordinates around a ring. Row i of W averages the successor and predecessor with weights wᵢ and 1 − wᵢ. Parameters 0.38 ≤ ρ ≤ 0.61 and 0.28 ≤ wᵢ ≤ 0.72 are shared by all objects within a world. A is invertible by diagonal dominance. The geometric series of ρW converges because the entries of W are nonnegative and each row sums to one.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>02 &nbsp; / &nbsp; 08</strong></footer></article><article id="s3"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>World models &nbsp; / &nbsp; IV · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>02 &nbsp; / &nbsp; 08</strong></footer></article><article id="s3"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>World models &nbsp; / &nbsp; IV · EN</div></header>
          <div class="papertext">
 <h2><span>03</span>Checking signs given the structure</h2>
 <p>Use the first eight commands in the first batch. Solve a linear system for A from the changes, recover the ring from its off-diagonal entries and calculate z. The remaining analysis assumes that the ring is correct and each component of z lies within 10⁻⁸ of its center rounded to 10⁻⁹. This is a sensitivity assumption.</p>
@@ -43,7 +43,7 @@
 <p>Given |xᵢ| ≥ 0.06, exclude a negative sign if the minimum over the vertices exceeds −0.06 + δ. Exclude a positive sign symmetrically. For each forced sign s, add the constraint s xᵢ ≥ 0.06 − δ and repeat the intersection until signs stabilize.</p>
 <blockquote>Every cut preserves all feasible parameters under the stated assumptions. Each assigned sign is therefore forced. A remaining uncertainty alone does not establish that two solutions exist.</blockquote>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>03 &nbsp; / &nbsp; 08</strong></footer></article><article id="s4"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>World models &nbsp; / &nbsp; IV · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>03 &nbsp; / &nbsp; 08</strong></footer></article><article id="s4"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>World models &nbsp; / &nbsp; IV · EN</div></header>
          <div class="papertext">
 <h2><span>04</span>Batch inference and ambiguity</h2>
 <table><thead><tr><th>Available constraints</th><th>Issued of 16,384</th><th>Errors</th></tr></thead><tbody>
@@ -61,7 +61,7 @@
 <p>The kit includes <strong>verify.py</strong>, which recomputes the table with standard Python. It uses integers and exact fractions after rounding. With NumPy, <strong>replay.py</strong> regenerates the series and reproduces the original model selection. Hidden signs are used only for scoring.</p>
 <p>A second implementation, <strong>independent.py</strong>, solves the linear systems using exact fractions from the CSV decimal strings. The minimum slack across all 640 magnitude bounds is approximately 0.003927 in both solutions.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>04 &nbsp; / &nbsp; 08</strong></footer></article><article id="s5"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>World models &nbsp; / &nbsp; IV · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>04 &nbsp; / &nbsp; 08</strong></footer></article><article id="s5"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>World models &nbsp; / &nbsp; IV · EN</div></header>
          <div class="papertext">
 <h2><span>05</span>Forecasts with a zero state</h2>
 <p>In all 32 worlds the fitted function f predicting readings is linear. For any supplied state s, the difference being tested simplifies.</p>
@@ -71,7 +71,7 @@
 <p>Measure the baseline and two new responses on one calibration object. A vector of eight entries equal to 0.5 gives an increment of 0.62Dᵢᵢ in row i. For b = (0.1, 0.2, …, 0.8), divide the second increment by Dᵢᵢ and subtract bᵢ. The remainder is 0.24bⱼ and identifies the successor j. This recovers A without knowing the ring order.</p>
 <p>On the same test commands, the maximum error was 5.55 × 10⁻¹⁶. This construction suffices in the noiseless model. We have no minimality proof for the two commands.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>05 &nbsp; / &nbsp; 08</strong></footer></article><article id="s6"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>World models &nbsp; / &nbsp; IV · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>05 &nbsp; / &nbsp; 08</strong></footer></article><article id="s6"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>World models &nbsp; / &nbsp; IV · EN</div></header>
          <div class="papertext">
 <h2><span>06</span>Which objects are available at decision time?</h2>
 <p>All three settings use 16 calibration objects and the rule in Section 3. Only the test readings available at decision time differ. Each world follows the original row order.</p>
@@ -84,7 +84,7 @@
 <h3>More feasible values for the last coordinate</h3>
 <p>In Section 4, taking t = 0.403 and 0.573 also gives −0.068203 and +0.071731. Each setting satisfies all 640 constraints with more than 0.0039269 slack. Since x depends continuously on t, an interval around each example preserves its sign.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>06 &nbsp; / &nbsp; 08</strong></footer></article><article id="s7"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>World models &nbsp; / &nbsp; IV · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>06 &nbsp; / &nbsp; 08</strong></footer></article><article id="s7"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>World models &nbsp; / &nbsp; IV · EN</div></header>
          <div class="papertext">
 <h2><span>07</span>When half the signs are inaccessible</h2>
 <p>Consider two worlds with the same ring in index order, D = I and ρ = 1/2. For each of 80 objects with index j from 0 to 79, assign the same signal in both worlds.</p>
@@ -94,7 +94,7 @@
 <p>In original world 0, test object 3, change just the weight of coordinate 3 from 0.662884 to 0.28 and recompute x at fixed z. The value +0.063464 becomes −0.316734. The shared-weight batch rule still gives a positive sign. The shared-weight assumption fails with no change in readings.</p>
 <p>With NumPy, <strong>controls.py</strong> verifies these examples, the three data access settings and the zero-state forecast.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>07 &nbsp; / &nbsp; 08</strong></footer></article><article id="s8"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>World models &nbsp; / &nbsp; IV · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>07 &nbsp; / &nbsp; 08</strong></footer></article><article id="s8"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>World models &nbsp; / &nbsp; IV · EN</div></header>
          <div class="papertext">
 <h2><span>08</span>What the readings can establish</h2>
 <p>Accurate predictions can coexist with substantial error in hidden variables [1]. One way to study inverse problems is to look for transformations that preserve measurements [2]. When available actions are known, we can ask which transformations remain compatible with their effects [3].</p>
@@ -107,5 +107,5 @@
 <p>[1] G. Massonis, A. F. Villaverde, J. R. Banga. <a href="https://doi.org/10.1093/bioinformatics/btac755">Improving dynamic predictions with ensembles of observable models</a>. Bioinformatics 39(1), btac755, 2023.</p>
 <p>[2] Y. Li, K. Lee, Y. Bresler. <a href="https://arxiv.org/abs/1501.06120">A Unified Framework for Identifiability Analysis in Bilinear Inverse Problems with Applications to Subspace and Sparsity Models</a>. arXiv:1501.06120.</p>
 <p>[3] K. Ahuja, J. Hartford, Y. Bengio. <a href="https://arxiv.org/abs/2110.15796">Properties from Mechanisms: An Equivariance Perspective on Identifiable Representation Learning</a>. arXiv:2110.15796.</p>
-<p class="declaration">Research questions, directions and criteria by Andrey Viktorovich Kuznetsov. Models, proofs, code, computations, analysis, checks and writing by ChatGPT (OpenAI) and AI agents. Working draft without independent human review.</p></div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>08 &nbsp; / &nbsp; 08</strong></footer></article></main></body></html>
+<p class="declaration">Research questions, directions and criteria by Andrey Viktorovich Kuznetsov. Models, proofs, code, computations, analysis, checks and writing by ChatGPT (OpenAI) and AI agents. Public working paper. Independent human review is pending.</p></div>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>08 &nbsp; / &nbsp; 08</strong></footer></article></main></body></html>

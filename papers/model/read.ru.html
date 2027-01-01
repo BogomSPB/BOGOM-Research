@@ -1,4 +1,4 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Точный прогноз, неверный знак · BOGOM Research</title><meta name="citation_language" content="ru"><meta name="citation_title" content="Точный прогноз, неверный знак"><link rel="alternate" type="application/pdf" href="model.ru.pdf"><link rel="alternate" type="application/x-bibtex" href="references.bib"><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/print.css"></head>
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>Точный прогноз, неверный знак · BOGOM Research</title><meta name="citation_language" content="ru"><meta name="citation_title" content="Точный прогноз, неверный знак"><link rel="alternate" type="application/pdf" href="model.ru.pdf"><link rel="alternate" type="application/x-bibtex" href="references.bib"><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/print.css"></head>
     <body class="model"><nav><a href="read.en.html" hreflang="en">EN</a><a class="bib" href="references.bib">BibTeX</a><a href="model.ru.pdf">Открыть PDF</a></nav><main><article id="s1"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Модель мира &nbsp; / &nbsp; IV · RU</div></header>
          <div class="papertext">
 <h1>Точный прогноз, неверный знак</h1><p class="by"><b>Постановка задач — Кузнецов Андрей Викторович</b> · <a class="orcid" rel="noopener noreferrer" href="https://orcid.org/0009-0006-2369-7949">ORCID 0009-0006-2369-7949</a><br>Исследование и текст — ChatGPT и ИИ-агенты · 01.01.2027</p>
@@ -16,7 +16,7 @@
 <h3>Зачем прослеживать путь команды</h3>
 <p>Команда может проверить реакцию прибора, оставив без проверки преобразование на его входе. Чтобы разделить два вопроса, мы измерили ошибку прогноза и ошибку определения знака на одних и тех же объектах.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>01 &nbsp; / &nbsp; 08</strong></footer></article><article id="s2"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Модель мира &nbsp; / &nbsp; IV · RU</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>01 &nbsp; / &nbsp; 08</strong></footer></article><article id="s2"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Модель мира &nbsp; / &nbsp; IV · RU</div></header>
          <div class="papertext">
 <h2><span>02</span>Что именно видит программа</h2>
 <p>Обозначим исходный вектор через x, команду через d, показание через y. Сначала скрытый канал B преобразует x. К полученному сигналу прибавляется d. Затем срабатывает линейный измерительный канал A.</p>
@@ -30,7 +30,7 @@
 <div class="eq">A = D(I + 0,24S) &nbsp; &nbsp; B = −(1 − ρ)(I − ρW)⁻¹</div>
 <p>D — положительная диагональная матрица. S задаёт сдвиг по кольцу. В строке i матрица W усредняет следующего и предыдущего соседей с весами wᵢ и 1 − wᵢ. Параметры 0,38 ≤ ρ ≤ 0,61 и 0,28 ≤ wᵢ ≤ 0,72 общие для всех объектов одного мира. A обратима по диагональному преобладанию, а ряд степеней ρW сходится, поскольку суммы строк W равны единице и её элементы неотрицательны.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>02 &nbsp; / &nbsp; 08</strong></footer></article><article id="s3"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Модель мира &nbsp; / &nbsp; IV · RU</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>02 &nbsp; / &nbsp; 08</strong></footer></article><article id="s3"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Модель мира &nbsp; / &nbsp; IV · RU</div></header>
          <div class="papertext">
 <h2><span>03</span>Проверка знака при известной структуре</h2>
 <p>Берём первые восемь команд из первого пакета. По разностям показаний решаем линейную систему для A, восстанавливаем кольцо по внедиагональным элементам и вычисляем z. Дальнейший расчёт предполагает верное кольцо и погрешность каждой координаты z до 10⁻⁸ относительно центра, округлённого до 10⁻⁹. Это условие анализа чувствительности.</p>
@@ -43,7 +43,7 @@
 <p>Зная |xᵢ| ≥ 0,06, исключаем отрицательный знак, если минимум выражения по вершинам больше −0,06 + δ. Положительный исключаем симметрично. Для установленного знака s добавляем ограничение s xᵢ ≥ 0,06 − δ и повторяем согласование до стабилизации знаков.</p>
 <blockquote>Каждое отсечение сохраняет допустимые параметры при принятых условиях. Поэтому установленный знак вынужден. Неопределённость после отсечений сама по себе ещё не доказывает существование двух решений.</blockquote>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>03 &nbsp; / &nbsp; 08</strong></footer></article><article id="s4"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Модель мира &nbsp; / &nbsp; IV · RU</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>03 &nbsp; / &nbsp; 08</strong></footer></article><article id="s4"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Модель мира &nbsp; / &nbsp; IV · RU</div></header>
          <div class="papertext">
 <h2><span>04</span>Пакетная проверка и неоднозначность</h2>
 <table><thead><tr><th>Доступные ограничения</th><th>Ответы из 16 384</th><th>Ошибки</th></tr></thead><tbody>
@@ -61,7 +61,7 @@
 <p>Скрипт <strong>verify.py</strong> пересчитывает таблицу на стандартном Python. После округления используются целые числа и точные дроби. Скрипт <strong>replay.py</strong> с NumPy заново создаёт серию и воспроизводит исходный подбор модели. Целевые знаки используются только для оценки.</p>
 <p>Второй расчёт, <strong>independent.py</strong>, решает системы над точными дробями из десятичных записей CSV. Для каждого из двух объяснений минимальный запас среди 640 ограничений на модуль составляет примерно 0,003927.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>04 &nbsp; / &nbsp; 08</strong></footer></article><article id="s5"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Модель мира &nbsp; / &nbsp; IV · RU</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>04 &nbsp; / &nbsp; 08</strong></footer></article><article id="s5"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Модель мира &nbsp; / &nbsp; IV · RU</div></header>
          <div class="papertext">
 <h2><span>05</span>Прогноз с нулевым состоянием</h2>
 <p>Во всех 32 мирах функция f, предсказывающая показания, линейна. При любом подставленном состоянии s проверяемая разность сокращается.</p>
@@ -71,7 +71,7 @@
 <p>Для одного калибровочного объекта измерим фон и два новых отклика. Вектор из восьми чисел 0,5 даёт приращение 0,62Dᵢᵢ в строке i. Для bᵢ = 0,1(i + 1) при i от 0 до 7 разделим второе приращение на Dᵢᵢ и вычтем bᵢ. Остаток равен 0,24bⱼ и определяет следующую вершину j. Это даёт A без знания порядка кольца.</p>
 <p>На тех же командах проверки максимум ошибки составил 5,55 × 10⁻¹⁶. Это достаточная конструкция для данной модели без шума. Минимальность двух команд здесь не доказана.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>05 &nbsp; / &nbsp; 08</strong></footer></article><article id="s6"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Модель мира &nbsp; / &nbsp; IV · RU</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>05 &nbsp; / &nbsp; 08</strong></footer></article><article id="s6"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Модель мира &nbsp; / &nbsp; IV · RU</div></header>
          <div class="papertext">
 <h2><span>06</span>Какие объекты доступны к моменту ответа</h2>
 <p>Во всех трёх вариантах используем 16 калибровочных объектов и одинаковое правило §3. Различаются только показания проверочных объектов, доступные при решении. В каждом мире порядок совпадает с порядком строк исходной таблицы.</p>
@@ -84,7 +84,7 @@
 <h3>Другие значения последней координаты</h3>
 <p>В примере §4 при t = 0,403 и 0,573 получаются ещё −0,068203 и +0,071731. В каждом случае все 640 ограничений выполняются с запасом более 0,0039269. Поскольку x непрерывно зависит от t, вокруг каждого примера есть интервал значений с тем же знаком.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>06 &nbsp; / &nbsp; 08</strong></footer></article><article id="s7"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Модель мира &nbsp; / &nbsp; IV · RU</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>06 &nbsp; / &nbsp; 08</strong></footer></article><article id="s7"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Модель мира &nbsp; / &nbsp; IV · RU</div></header>
          <div class="papertext">
 <h2><span>07</span>Когда половина знаков недоступна</h2>
 <p>Возьмём два мира с одинаковым кольцом по порядку, D = I и ρ = 1/2. У каждого из 80 объектов с индексом j от 0 до 79 зададим одинаковый в обоих мирах сигнал</p>
@@ -94,7 +94,7 @@
 <p>В исходном мире 0 у проверочного объекта 3 заменим только вес координаты 3 с 0,662884 на 0,28 и пересчитаем x по прежнему z. Значение +0,063464 станет −0,316734. Пакетное правило по общим весам по-прежнему даёт плюс. Условие общих весов нарушено, а показания не изменились.</p>
 <p>Скрипт <strong>controls.py</strong> с NumPy проверяет эти примеры, три режима доступа и прогноз с нулевым состоянием.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>07 &nbsp; / &nbsp; 08</strong></footer></article><article id="s8"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Модель мира &nbsp; / &nbsp; IV · RU</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>07 &nbsp; / &nbsp; 08</strong></footer></article><article id="s8"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Модель мира &nbsp; / &nbsp; IV · RU</div></header>
          <div class="papertext">
 <h2><span>08</span>Что можно установить по измерениям</h2>
 <p>Высокая точность прогноза может сочетаться с большой ошибкой в скрытых переменных [1]. Для обратных задач полезно искать преобразования, сохраняющие измерения [2]. Если известны доступные действия, важно установить, какие преобразования совместимы со всеми их последствиями [3].</p>
@@ -107,5 +107,5 @@
 <p>[1] G. Massonis, A. F. Villaverde, J. R. Banga. <a href="https://doi.org/10.1093/bioinformatics/btac755">Improving dynamic predictions with ensembles of observable models</a>. Bioinformatics 39(1), btac755, 2023.</p>
 <p>[2] Y. Li, K. Lee, Y. Bresler. <a href="https://arxiv.org/abs/1501.06120">A Unified Framework for Identifiability Analysis in Bilinear Inverse Problems with Applications to Subspace and Sparsity Models</a>. arXiv:1501.06120.</p>
 <p>[3] K. Ahuja, J. Hartford, Y. Bengio. <a href="https://arxiv.org/abs/2110.15796">Properties from Mechanisms: An Equivariance Perspective on Identifiable Representation Learning</a>. arXiv:2110.15796.</p>
-<p class="declaration">Постановка задач, выбор направлений и критериев — Кузнецов Андрей Викторович. Модели, доказательства, код, вычислительные опыты, анализ, проверки и текст — ChatGPT (OpenAI) и ИИ-агенты. Рабочая версия. Независимая экспертиза человеком не проведена.</p></div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>08 &nbsp; / &nbsp; 08</strong></footer></article></main></body></html>
+<p class="declaration">Постановка задач, выбор направлений и критериев — Кузнецов Андрей Викторович. Модели, доказательства, код, вычислительные опыты, анализ, проверки и текст — ChatGPT (OpenAI) и ИИ-агенты. Открытая рукопись. Независимая экспертиза человеком не проведена.</p></div>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>08 &nbsp; / &nbsp; 08</strong></footer></article></main></body></html>

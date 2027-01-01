@@ -1,6 +1,6 @@
 # IV · Точный прогноз, неверный знак
 
-> [Вклад и статус / Contributions and status](CONTRIBUTORS.md) · Рабочая рукопись для проверки. Модели, доказательства и текст созданы ИИ. / Working draft for review. AI-generated models, proofs and text.
+> [Вклад / Contributions](CONTRIBUTORS.md) · [Условия / Licences](../../NOTICE.md) · Открытая рабочая рукопись. Исследование и текст подготовили системы ИИ. / Public working paper. Research and writing by AI systems.
 
 **Right prediction, wrong sign**
 
@@ -39,7 +39,7 @@ python3 -IB replay.py
 - [signs.csv](signs.csv) хранит скрытое значение x, исходную оценку контроллера и выданный им знак. Ноль означает отказ. Номер проверочного объекта равен общему номеру минус 16.
 - [responses.csv](responses.csv) содержит спрогнозированные и наблюдавшиеся изменения показаний. По четыре команды на каждый из 64 проверочных объектов, по восемь координат на команду.
 
-## Дополнительные проверки · 1.0-rc4.1 · 01.01.2027
+## Дополнительные проверки · 1.0.0 · 01.01.2027
 
 ```sh
 python3 -IB controls.py
@@ -66,7 +66,7 @@ To regenerate the data, run `python3 -IB replay.py` with NumPy installed. Tested
 Indices start at zero. World seeds are 510000 plus the world index. Units are dimensionless. The readings table contains eight baseline components per object and the first eight commands and their readings. The signs table contains hidden values, estimates and issued signs. Zero denotes abstention. Add 16 to a test index to obtain its object index. The responses table stores predicted and observed changes for four probes per test object across eight coordinates. This is a replay of a fixed synthetic series.
 
 
-### Additional checks · 1.0-rc4.1 · 2027-01-01
+### Additional checks · 1.0.0 · 2027-01-01
 
 Run `python3 -IB controls.py` with NumPy, the adjacent `verify.py`, `replay.py` and data tables. [Code](controls.py) · [Reference output](controls.txt). Tested with CPython 3.12.16 and NumPy 2.3.5. Counts must agree exactly and maximum response error must be below 10⁻¹¹. Last digits depend on the linear algebra implementation.
 
