@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>The minimax cost of round-limited binary verification on graphs · BOGOM Research</title><meta name="citation_language" content="en"><meta name="citation_title" content="The minimax cost of round-limited binary verification on graphs"><link rel="alternate" type="application/pdf" href="verification.en.pdf"><link rel="alternate" type="application/x-bibtex" href="references.bib"><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/print.css"></head>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>The minimax cost of round-limited binary verification on graphs · BOGOM Research</title><meta name="citation_language" content="en"><meta name="citation_title" content="The minimax cost of round-limited binary verification on graphs"><link rel="alternate" type="application/pdf" href="verification.en.pdf"><link rel="alternate" type="application/x-bibtex" href="references.bib"><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/print.css"></head>
     <body class="verification"><nav><a href="read.ru.html" hreflang="ru">RU</a><a class="bib" href="references.bib">BibTeX</a><a href="verification.en.pdf">Open PDF</a></nav><main><article id="s1"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
          <div class="papertext">
 <h1>The minimax cost of round-limited binary verification on graphs</h1><p class="by"><b>Research questions — Andrey Viktorovich Kuznetsov</b> · <a class="orcid" rel="noopener noreferrer" href="https://orcid.org/0009-0006-2369-7949">ORCID 0009-0006-2369-7949</a><br>Research and text by ChatGPT and AI agents · 01.01.2027</p>
@@ -7,7 +7,7 @@
 <p>For every feasible partial observation we minimize worst-case cost over all deterministic strategies. A single walk with a recursive subdivision fixed before further queries attains the optimum whenever the cost is positive and finite. The lower bound extracts such a witness from inconsistent parity constraints on the first batch. Incremental shortest paths give O(Rn⁴) arithmetic operations for n vertices. On a five-cycle with a cheap leaf, the optimal costs for one, two and three rounds are 50, 40 and 31. One hidden change of the reports removes the saving in this example. On a unit-price 25-cycle with the same option of change the minima are 25, 25 and 17.</p>
 <p><strong>Keywords</strong> · query complexity, parallel decision trees, parity constraints, monochromatic edges, minimax search</p>
 <svg class="fig overview" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 222" role="img" aria-label="Three rounds reduce cost from 50 to 31. Allowing one update leaves cost at 50."><rect width="640" height="222" rx="14" fill="#f3f7fc"/><text x="22" y="31" text-anchor="start" font-size="18" fill="#183765" font-weight="670">Minimum cost · five-cycle with a leaf</text><path d="M23 55L45 55" stroke-width="5" stroke="#235fa8" fill="none"/><text x="54" y="60" text-anchor="start" font-size="14" fill="#183765" font-weight="550">Fixed reports</text><path d="M294 55L316 55" stroke-width="5" stroke="#7954b6" fill="none"/><text x="325" y="60" text-anchor="start" font-size="14" fill="#183765" font-weight="550">At most one update</text><text x="22" y="96" text-anchor="start" font-size="16" fill="#183765" font-weight="550">1 round</text><path d="M122 84L567.0 84" stroke-width="8" stroke="#235fa8" fill="none"/><text x="579.0" y="89" text-anchor="start" font-size="15" fill="#235fa8" font-weight="670">50</text><path d="M122 100L567.0 100" stroke-width="8" stroke="#7954b6" fill="none"/><text x="579.0" y="105" text-anchor="start" font-size="15" fill="#7954b6" font-weight="670">50</text><text x="22" y="141" text-anchor="start" font-size="16" fill="#183765" font-weight="550">2 rounds</text><path d="M122 129L478.0 129" stroke-width="8" stroke="#235fa8" fill="none"/><text x="490.0" y="134" text-anchor="start" font-size="15" fill="#235fa8" font-weight="670">40</text><path d="M122 145L567.0 145" stroke-width="8" stroke="#7954b6" fill="none"/><text x="579.0" y="150" text-anchor="start" font-size="15" fill="#7954b6" font-weight="670">50</text><text x="22" y="186" text-anchor="start" font-size="16" fill="#183765" font-weight="550">3 rounds</text><path d="M122 174L397.90000000000003 174" stroke-width="8" stroke="#235fa8" fill="none"/><text x="409.90000000000003" y="179" text-anchor="start" font-size="15" fill="#235fa8" font-weight="670">31</text><path d="M122 190L567.0 190" stroke-width="8" stroke="#7954b6" fill="none"/><text x="579.0" y="195" text-anchor="start" font-size="15" fill="#7954b6" font-weight="670">50</text></svg></div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>01 &nbsp; / &nbsp; 25</strong></footer></article><article id="s2"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>01 &nbsp; / &nbsp; 25</strong></footer></article><article id="s2"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
          <div class="papertext">
 <h2><span>02</span>Introduction</h2>
 <p>Did a command move the intended object? A controller may consult several monitors, but two programs reading the same frame can reproduce the same error. A useful specification would state which pairs cannot both be wrong. If one such pair agrees, its report certifies the answer. Obtaining the certificate has a cost. A deadline separately limits how many times the controller can wait for a reply.</p>
@@ -17,7 +17,7 @@
 <p>The key step is a lower bound against strategies that can switch to a different part of the graph after every batch. It implies a stronger structural conclusion than an upper bound from searching any chosen walk. One can commit to the walk and its nested subdivisions in advance. Replies still determine the next batch.</p>
 <p>We give an implementation using incremental distances, derive a closed cost criterion for unit prices and a precise condition for a cheap leaf to help, and test the recurrence against exhaustive games. Two examples isolate the role of time consistency.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>02 &nbsp; / &nbsp; 25</strong></footer></article><article id="s3"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>02 &nbsp; / &nbsp; 25</strong></footer></article><article id="s3"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
          <div class="papertext">
 <h2><span>03</span>Related work</h2>
 <p>Lovász, Naor, Newman and Wigderson [1, §§3.3–4] studied monochromatic-edge search and the search for a violated clause in a 2-CNF formula. Their Theorem 4.1 places sequential query depth between log₂ m and 2 + log₂ m for a smallest unsatisfiable subformula with m clauses. Buresh-Oppenheim and Mitchell [2, §3] characterize the minimum size of a tree-like resolution refutation by paths in an implication graph. Its relationship to search trees [3, §3] concerns tree size. Our objective is the maximum sum of prices on a branch.</p>
@@ -25,7 +25,7 @@
 <p>Fault families also occur in Byzantine quorum systems [7] and in models of correlated monitor errors [8]. We take the family as given. Establishing its validity from observations is a separate problem.</p>
 <p>One layer of our computation has the additive and bottleneck structure of a quickest path [9]. We use known distance updates [10] to evaluate the layer. The game-theoretic step is to prove that these layers give a matching lower bound for unrestricted deterministic batch selection.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>03 &nbsp; / &nbsp; 25</strong></footer></article><article id="s4"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>03 &nbsp; / &nbsp; 25</strong></footer></article><article id="s4"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
          <div class="papertext">
 <h2><span>04</span>The verification game</h2>
 <p>Let G = (V, E) be a finite simple undirected graph with n ≥ 1 vertices. A world consists of a truth bit t and a report vector y. The truth and each y<sub>i</sub> take values in {0, 1} and remain fixed. The set of allowed worlds is given by</p>
@@ -37,7 +37,7 @@
 <h3>Rules of the game</h3>
 <p>In one round the controller chooses a set T ⊆ V ∖ Q of unread vertices and pays c(T) = ∑<sub>i∈T</sub> c<sub>i</sub>. Let OPT<sub>r</sub>(Q) be the minimum worst-case additional payment over deterministic strategies correct in every compatible world within r rounds. Early stopping is allowed. An impossible task has cost ∞. The minimum over an empty set is also ∞. Idle rounds can be skipped, so a horizon of n rounds suffices whenever the task is solvable.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>04 &nbsp; / &nbsp; 25</strong></footer></article><article id="s5"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>04 &nbsp; / &nbsp; 25</strong></footer></article><article id="s5"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
          <div class="papertext">
 <h2><span>05</span>Monochromatic-edge search</h2>
 <p>Write COL₂(G) for the problem of finding a monochromatic edge in an arbitrary binary coloring of a nonbipartite G [1]. Equivalently, find a falsified clause of the formula having two clauses per edge ij,</p>
@@ -48,7 +48,7 @@
 <h3>Solvability</h3>
 <p>From an empty history, one batch succeeds precisely when its induced subgraph is nonbipartite. Thus its minimum cost is the minimum total vertex price of an odd cycle. On a bipartite graph a proper coloring of the entire graph leaves both truths possible even with unlimited rounds.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>05 &nbsp; / &nbsp; 25</strong></footer></article><article id="s6"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>05 &nbsp; / &nbsp; 25</strong></footer></article><article id="s6"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
          <div class="papertext">
 <h2><span>06</span>A single table for all histories</h2>
 <p>An auxiliary link (i, j, p) requires y<sub>i</sub> ⊕ y<sub>j</sub> = p, where ⊕ denotes addition modulo two. We allow loops and both labels on the same pair. In layer zero set D<sub>0</sub>(i,i,0) = 0 for each vertex and D<sub>0</sub>(i,j,1) = 0 for each edge in both directions. All other entries start at ∞.</p>
@@ -61,7 +61,7 @@
 <p>The term U<sub>r</sub> pays for the starting vertex of a closed walk with odd label sum. In W<sub>r</sub>, the endpoint reports are already known and violate the requirement of the whole walk. The indices i and j may coincide. A one-link walk shows that each entry of D<sub>r</sub> is nonincreasing in r.</p>
 <blockquote><strong>Theorem 1.</strong> For every feasible Q and integer r ≥ 0, OPT<sub>r</sub>(Q) = V<sub>r</sub>(Q). For a finite positive optimum, a single recursively subdivided walk, chosen before any further queries, suffices.</blockquote>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>06 &nbsp; / &nbsp; 25</strong></footer></article><article id="s7"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>06 &nbsp; / &nbsp; 25</strong></footer></article><article id="s7"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
          <div class="papertext">
 <h2><span>07</span>Proof of Theorem 1 · Attainment</h2>
 <h3>Base of the induction</h3>
@@ -73,7 +73,7 @@
 <h3>Fixing a walk in advance</h3>
 <p>Recursively replace each link by a minimizing walk one layer down until the original edges are reached. Suppress empty even links. This yields a single walk with nested subdivisions. At each level follow the first violated child in a predetermined order. If all relevant junctions are known, descend without a query. Inductively each violated link admits its own subdivision within its own price. New junctions are paid for once and the chosen child costs at most the link’s threshold. A violation at layer zero gives an agreeing edge.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>07 &nbsp; / &nbsp; 25</strong></footer></article><article id="s8"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>07 &nbsp; / &nbsp; 25</strong></footer></article><article id="s8"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
          <div class="papertext">
 <h2><span>08</span>Proof of Theorem 1 · Lower bound</h2>
 <p>Resolved histories cost zero in all layers by monotonicity. Consider any successful strategy on an undecided feasible history. Let B be its finite worst-case cost, T the first nonempty batch and H = B − c(T) ≥ 0. If U<sub>r−1</sub> ≤ H, monotonicity gives V<sub>r</sub>(Q) ≤ B. In the remaining case U<sub>r−1</sub> &gt; H.</p>
@@ -85,7 +85,7 @@
 <p>Split that path, or a cycle meeting Q, at all vertices of Q. At least one segment has incompatible ends, which may coincide. Its internal vertices are distinct members of T. If the entire cycle lies in T, pay for its start and each other vertex once. Either way the vertex charge is at most c(T).</p>
 <p>The largest link value on the selected segment or cycle is an available threshold h ≤ H. Consequently W<sub>r</sub>(Q) or U<sub>r</sub> is at most B. Together with the upper bound this proves the theorem, including infinite values.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>08 &nbsp; / &nbsp; 25</strong></footer></article><article id="s9"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>08 &nbsp; / &nbsp; 25</strong></footer></article><article id="s9"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
          <div class="papertext">
 <h2><span>09</span>Incremental distance computation</h2>
 <p>Make two copies (i,0) and (i,1) of each vertex i, each of weight c<sub>i</sub>. Denote the weight of copy x by w(x). A link (i,j,p) joins (i,a) to (j,a ⊕ p) for a = 0,1. A parity-p walk from i to j lifts to a walk from (i,0) to (j,p), and conversely. Positive weights allow removal of a closed subwalk between repeated copies. A finite minimum is attained by a simple lifted path. Discard loops at a single copy but keep edges between distinct copies of the same original vertex.</p>
@@ -97,7 +97,7 @@
 <div class="eq">h + F′(x,y) − w(x) − w(y).</div>
 <p>If it improves D[x,y], record the new value and h. Retain the earliest threshold on ties. Replace F by F′ and continue. All finite edges of the layer enter exactly once.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>09 &nbsp; / &nbsp; 25</strong></footer></article><article id="s10"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>09 &nbsp; / &nbsp; 25</strong></footer></article><article id="s10"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
          <div class="papertext">
 <h2><span>10</span>Correctness and running time</h2>
 <p><strong>Proposition 2.</strong> For 1 ≤ R ≤ n, Algorithm 1 constructs the first R layers in O(Rn⁴) arithmetic and comparison operations. One can recover an optimal next batch for any feasible history of finite positive cost in O(n²) further operations.</p>
@@ -109,7 +109,7 @@
 <div class="eq">F(x,u) + w(v) &lt; F(x,v),<br>F(v,y) + w(u) &lt; F(u,y).</div>
 <p>If the first inequality fails, use the old path to v, then the old path from v to y, subtracting w(v) once at the junction. This costs no more than the proposed route. The other inequality follows by reversal. Both tests are necessary. The final comparison is still required.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>10 &nbsp; / &nbsp; 25</strong></footer></article><article id="s11"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>10 &nbsp; / &nbsp; 25</strong></footer></article><article id="s11"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
          <div class="papertext">
 <h2><span>11</span>Batch recovery and bit complexity</h2>
 <p><strong>Proof of Proposition 2, continued.</strong> Check the history and evaluate U and W in O(n²). For the winning endpoints use the recorded threshold on the preceding layer. Dijkstra’s algorithm on the dense lifted graph with entry fee w(v) for visiting v recovers a minimizing path in O(n²). The final entry fee is constant for fixed endpoints. Merge repeated original vertices, omit known reports and include the start if needed for U.</p>
@@ -118,7 +118,7 @@
 <p>Storing values and thresholds takes O(Rn²) numbers, or O(n²) for the first decision only. Scale rational fees by their least common denominator. Let S be the sum of the scaled fees. Each finite F is at most 2S by simplicity. All reachable lifted pairs already have finite D in layer one by expansion into original edges. Hence finite D ≤ 2S. All finite candidates are O(S).</p>
 <p>For b-bit numerators and denominators the scaled numbers use O(nb + log n) bits, or O(b + log n) for integer prices. Addition and comparison cost linear time in this width. Common scaling and final reduction are separate operations.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>11 &nbsp; / &nbsp; 25</strong></footer></article><article id="s12"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>11 &nbsp; / &nbsp; 25</strong></footer></article><article id="s12"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
          <div class="papertext">
 <h2><span>12</span>The unit-price formula</h2>
 <p>Suppose each query costs one unit. Let g be the length of a shortest odd cycle. Let ℓ(Q) be the length of a shortest original graph walk between observed vertices whose length parity differs from the XOR of their bits. Endpoints may coincide. Missing distances are infinite.</p>
@@ -130,7 +130,7 @@
 <div class="eq">V<sub>r</sub>(Q) = min {1 + f<sub>r</sub>(g), f<sub>r</sub>(ℓ(Q))}.</div>
 <p><strong>Proof.</strong> The condition D<sub>r</sub>(i,j,p) ≤ b is equivalent to the existence of a walk of parity p and length at most M<sub>r</sub>(b). Layer zero permits an empty walk or an edge. A nonempty witness with k internal occurrences expands by induction into k+1 walks, each of length at most M<sub>r−1</sub>(b−k). Conversely, for a maximizing k, split the original nonempty walk into at most k+1 such pieces. The largest of their previous values is an available threshold. Empty walks are always available. The shortest odd closed walk has length g since it contains an odd cycle. Substitute the two distances in Theorem 1.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>12 &nbsp; / &nbsp; 25</strong></footer></article><article id="s13"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>12 &nbsp; / &nbsp; 25</strong></footer></article><article id="s13"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
          <div class="papertext">
 <h2><span>13</span>The sequential special case</h2>
 <p>Suppose the history is empty, the graph is nonbipartite and each query costs one. With enough rounds, the minimum number of queries is</p>
@@ -141,7 +141,7 @@
 <p>The tree therefore has at least 2g leaves. Its depth is at least ⌈log₂(2g)⌉. For the upper bound, query one vertex of a shortest odd cycle. On the resulting walk both endpoint bits are known and cannot alternate along the entire walk. Query a midpoint, then recurse on an incompatible half until an edge remains.</p>
 <p>One may also derive this count from [2, §3]. Each implication path from a literal to its negation or back projects to an odd closed walk with at least g distinct clause labels. A shortest odd cycle attains g in both directions. Their formula gives 4g−1 proof nodes, hence 2g leaves. Leaf counts alone do not control tariffs or rounds.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>13 &nbsp; / &nbsp; 25</strong></footer></article><article id="s14"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>13 &nbsp; / &nbsp; 25</strong></footer></article><article id="s14"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
          <div class="papertext">
 <h2><span>14</span>When a source outside the cycle helps</h2>
 <p>Attach a new vertex by a single edge to an odd cycle of length g. Call that vertex the leaf. Each cycle query costs p &gt; 0 and a leaf query costs a &gt; 0. No reports are known initially. For r ≥ 1 define</p>
@@ -152,7 +152,7 @@
 <p><strong>Lower bound.</strong> Suppose a strategy were cheaper than both alternatives. If it costs B, a free leaf report implies pu ≤ B &lt; pm, hence u &lt; m. A branch avoiding the leaf buys at most m−1 cycle vertices. A branch buying it buys at most u−1 cycle vertices.</p>
 <p>Simulate the strategy on the cycle alone. For a leaf request return the complement of the neighbor's bit, buying the neighbor in the same batch if needed and caching its answer until requested. Every cycle world extends this way. This uses at most m−1 cycle queries even after adding a neighbor, since u &lt; m. This contradicts Corollary 3. Finally m−1 ≤ u ≤ m by monotonicity of f<sub>r</sub>, proving the savings criterion.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>14 &nbsp; / &nbsp; 25</strong></footer></article><article id="s15"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>14 &nbsp; / &nbsp; 25</strong></footer></article><article id="s15"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
          <div class="papertext">
 <h2><span>15</span>Six sources and three rounds</h2>
 <p>Connect sources 0, 1, 2, 3, 4 in a cycle. Source 5 is adjacent only to 0. Each of the first five sources costs 10 to query, and the last one costs 1. No reports are known initially. Proposition 4 gives the following costs.</p>
@@ -168,7 +168,7 @@
 <p><strong>The reports differ.</strong> The path 5–0–4–3–2 has four edges. Alternating reports would force its endpoints to agree. An agreeing edge must lie on this path.</p>
 <p>Query a midpoint of the chosen path. Keep a section whose endpoints still conflict with alternation. It has at most two edges. If needed, query the last internal vertex. Even in the worst case the cost is 11 + 10 + 10 = 31.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>15 &nbsp; / &nbsp; 25</strong></footer></article><article id="s16"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>15 &nbsp; / &nbsp; 25</strong></footer></article><article id="s16"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
          <div class="papertext">
 <h2><span>16</span>Sensitivity to a hidden report change</h2>
 <p>In a separate game the truth stays fixed. Between batches the reports may change once, unseen, to any vector allowed for that truth. Rereading costs the full price.</p>
@@ -181,7 +181,7 @@
 <p>Buying the full cycle at once costs 50. Suppose a three-round policy could guarantee a lower cost. Its first batch omits at least one cycle vertex. Give alternating replies, leaving both truths possible. If the batch buys a source costing 10, allow an update before round two. Every report vector compatible with either truth is again possible. Less than 40 remains for two rounds, although even fixed reports require 40.</p>
 <p>If the first batch buys only the leaf, extend its reply to an alternating assignment on the union of the first two batches. This union still omits a cycle vertex, and only one bit was fixed. Both truths remain possible. After an update before the final round, a single batch costs 50. Both cases contradict the proposed budget. A shorter horizon cannot cost less.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>16 &nbsp; / &nbsp; 25</strong></footer></article><article id="s17"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>16 &nbsp; / &nbsp; 25</strong></footer></article><article id="s17"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
          <div class="papertext">
 <h2><span>17</span>Checking the calculations</h2>
 <p>The accompanying <strong>verify.py</strong> implements two solvers. One builds the layers D and recovers a walk. The other enumerates all allowed worlds. For each possible batch it partitions the worlds by reply, adds the largest continuation cost to the batch price and minimizes over batches. This enumeration never consults D.</p>
@@ -198,7 +198,7 @@
 <h3>How typical is the saving?</h3>
 <p>In a further sample (seed 284491) of 32 graphs on six and seven vertices with rational prices, all 144,512 values agreed for horizons 0–3. Of 23 instances solvable from an empty history, one became cheaper in the second round. None saw further savings in the third. These frequencies describe the sample. Their counterparts in real systems remain unknown.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>17 &nbsp; / &nbsp; 25</strong></footer></article><article id="s18"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>17 &nbsp; / &nbsp; 25</strong></footer></article><article id="s18"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
          <div class="papertext">
 <h2><span>18</span>Additional computational checks</h2>
 <p><strong>Independent five-vertex enumeration.</strong> The program <strong>independent.py</strong> enumerates all 1,024 labeled simple graphs on five vertices. It tests unit prices and the fixed vector (2,3,5,7,11) on labels 0 through 4. For each price vector, 16,640 of the 1,024 × 3⁵ graph–history pairs are infeasible and excluded. Every remaining pair is evaluated at horizons 0–5.</p>
@@ -208,7 +208,7 @@
 <p>On 15 additional graphs of orders 8 to 24 the incremental versions with and without filtering agree with full recomputation on both values and earliest winning thresholds. The filter reduces candidate comparisons in this sample. This count excludes sorting, constructing the filter and other overhead.</p>
 <p><strong>regression.py</strong> checks large fees, unreachable states and one-pass input. See the README for all commands. The tests overlap and give no population estimates.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>18 &nbsp; / &nbsp; 25</strong></footer></article><article id="s19"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>18 &nbsp; / &nbsp; 25</strong></footer></article><article id="s19"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
          <div class="papertext">
 <h2><span>19</span>Discussion and limits</h2>
 <p>In Theorem 1 the controller chooses a walk and all its subdivisions from the graph, prices, round limit and initial history. It uses live replies to choose a violated segment. Fixing every batch in advance would allow their union to be queried in a single round.</p>
@@ -219,7 +219,7 @@
 <h3>Conclusion</h3>
 <p>The theorem gives a worst-case bound for fixed reports. A report change preserving the truth removes all savings in §16 but only part of the savings in §§20–24. Efficient exact optimization for general graphs with bounded changes remains a separate question. For comparison, on C<sub>25</sub> without changes three rounds cost 7 by §12 since M<sub>3</sub>(5) = 18 and M<sub>3</sub>(6) = 27. All examples are synthetic.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>19 &nbsp; / &nbsp; 25</strong></footer></article><article id="s20"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>19 &nbsp; / &nbsp; 25</strong></footer></article><article id="s20"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
          <div class="papertext">
 <h2><span>20</span>A change on a longer cycle</h2>
 <blockquote><strong>Proposition 5.</strong> On the simple cycle C<sub>25</sub> with unit prices and empty history, the minimax costs for one, two and three rounds in the game of §16 are 25, 25 and 17, respectively.</blockquote>
@@ -231,7 +231,7 @@
 <!-- supplement -->
 <table><thead><tr><th>Reports</th><th>1 round</th><th>2 rounds</th><th>3 rounds</th></tr></thead><tbody><tr><td>Fixed</td><td>25</td><td>9</td><td>7</td></tr><tr><td>At most one change</td><td>25</td><td>25</td><td>17</td></tr></tbody></table><p>The first row follows from §12. For three rounds M<sub>3</sub>(5) = 18 &lt; 25 ≤ M<sub>3</sub>(6) = 27. The initial query adds one to the minimum budget of 6.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>20 &nbsp; / &nbsp; 25</strong></footer></article><article id="s21"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>20 &nbsp; / &nbsp; 25</strong></footer></article><article id="s21"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
          <div class="papertext">
 <h2><span>21</span>Why 16 queries cannot suffice</h2>
 <p>Suppose the budget is 16. For a first nonempty batch of size m make a longest arc of length D ≥ d = ⌈25/m⌉ the only conflicting one. The second batch of size j must include all D−1 internal vertices. Otherwise, without changing the vector, leave a gap as in §20. A change before the last batch would then require 25 fresh queries.</p>
@@ -239,7 +239,7 @@
 <div class="eq">25 ≤ j + (j−d+2)(16−m−j).</div>
 <p>Put k = j−d+2. The right side equals d−2 + k(19−m−d−k). For m = 1 already j ≥ 24. For m = 2, 3, 4 the upper bounds are 15, 19, 21 respectively, since k(a−k) ≤ ⌊a²/4⌋ for integers k,a. For m ≥ 5 we have d ≤ 5 and 10 ≤ m+d ≤ 17 from md ≥ 25 and j ≥ d−1. Thus the right side is at most 3 + ⌊9²/4⌋ = 23. Every first batch leads to a contradiction.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>21 &nbsp; / &nbsp; 25</strong></footer></article><article id="s22"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>21 &nbsp; / &nbsp; 25</strong></footer></article><article id="s22"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
          <div class="papertext">
 <h2><span>22</span>A strategy using at most 17 queries</h2>
 <p>Number the vertices 0 through 24 in cyclic order. Query 0, 5, 10, 15, 20. Rotate the origin by a multiple of five and complement all bit names if necessary. Use the first matching offset among 0, 5, 10, 15, 20. The table covers all cases. Up to complementation there are at most two ones, which if present as a pair are adjacent or separated by one position around the circle.</p>
@@ -253,7 +253,7 @@
 <p>If two adjacent reports in batch two agree, return their bit. Otherwise reports 1–4 alternate. Test whether both batches can share a fixed vector. Repeated reports must agree, then apply §4 to the union. If such a vector exists, its truth c is unique. Both ends of the path 0–5 are zero and one of their neighbors on this path is zero as well. Hence c = 0 in the new bit names.</p>
 <p>For each conflicting arc of batch two take all internal vertices. If c exists, add any endpoints reporting 1−c. Buy the smallest such batch, breaking ties by the lowest original label of the starting vertex.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>22 &nbsp; / &nbsp; 25</strong></footer></article><article id="s23"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>22 &nbsp; / &nbsp; 25</strong></footer></article><article id="s23"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
          <div class="papertext">
 <h2><span>23</span>Proof for the final batch</h2>
 <p><strong>No shared vector.</strong> The change has already occurred. Batches two and three together reveal an agreeing edge on the chosen arc because alternation is impossible. Return its bit. In every row of the table consecutive second-batch queries are at most six edges apart. At most five internal vertices are needed.</p>
@@ -261,7 +261,7 @@
 <h3>Cost when c exists</h3>
 <p>In the first two rows use arc 10–15 with two zero endpoints. In row three, report 16 is zero because 15 reports one. Arc 16–20 has length four and reports 0 and 1. In row four, reports 9 and 21 are zero because 10 and 20 report one. One of 4 and 1 reports zero, so either 4–9 or 21–1 across the origin works. Each listed arc takes four queries including rereads. Total cost is at most 5 + 7 + 5 = 17. This proves the proposition.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>23 &nbsp; / &nbsp; 25</strong></footer></article><article id="s24"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>23 &nbsp; / &nbsp; 25</strong></footer></article><article id="s24"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
          <div class="papertext">
 <h2><span>24</span>Checking the game with a change</h2>
 <p><strong>cycle25.py</strong> checks the bound in §21 and all 32 first replies, 128 second replies per first reply and all replies to each required third batch. For each truth and each possible time of change, including no change, the program applies §4 separately to the constant parts of the transcript. Repeated reports must agree within each part.</p>
@@ -273,7 +273,7 @@
 <h3>Scope of the comparison</h3>
 <p><a href="https://doi.org/10.1007/s42519-026-00560-9">Gupta and Katona (2026)</a> allow one false answer to a group test. <a href="https://doi.org/10.4230/LIPIcs.OPODIS.2025.7">Pan and Potop-Butucaru (2026)</a> study mobile faults in distributed agreement. <a href="https://doi.org/10.4230/LIPIcs.ITCS.2024.11">Ben-Eliezer et al. (2024)</a> allow corruption between batches in property testing. Here the whole vector can change once while the truth stays fixed. The cost of 17 is proved for one specific game. Priority remains unestablished.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>24 &nbsp; / &nbsp; 25</strong></footer></article><article id="s25"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>24 &nbsp; / &nbsp; 25</strong></footer></article><article id="s25"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Verification theory &nbsp; / &nbsp; II · EN</div></header>
          <div class="papertext">
 <h2><span>25</span>References</h2>
 <p>[1] L. Lovász, M. Naor, I. Newman, A. Wigderson. <a href="https://doi.org/10.1137/S0895480192233867">Search Problems in the Decision Tree Model</a>. SIAM Journal on Discrete Mathematics 8(1), 119–132, 1995. <a href="https://www.math.ias.edu/~avi/PUBLICATIONS/MYPAPERS/MONI/search.pdf#page=10">§§3.3–4</a>.</p>
@@ -286,5 +286,5 @@
 <p>[8] L. Zanolini. <a href="https://arxiv.org/abs/2610.29178">Correlated Failures of AI Approval Monitors</a>. arXiv:2610.29178, §2, 2026.</p>
 <p>[9] Y. L. Chen, Y. H. Chin. <a href="https://doi.org/10.1016/0305-0548%2890%2990039-A">The quickest path problem</a>. Computers &amp; Operations Research 17(2), 153–161, 1990.</p>
 <p>[10] A. Slobbe, E. Bergamini, H. Meyerhenke. <a href="https://publikationen.bibliothek.kit.edu/1000052742/3801174">Faster Incremental All-pairs Shortest Paths</a>. Karlsruhe Reports in Informatics 2016,4. Karlsruhe Institute of Technology, 2016.</p>
-<p class="declaration">Research questions, directions and criteria by Andrey Viktorovich Kuznetsov. Models, proofs, code, computations, analysis, checks and writing by ChatGPT (OpenAI) and AI agents. Working draft without independent human review.</p></div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>25 &nbsp; / &nbsp; 25</strong></footer></article></main></body></html>
+<p class="declaration">Research questions, directions and criteria by Andrey Viktorovich Kuznetsov. Models, proofs, code, computations, analysis, checks and writing by ChatGPT (OpenAI) and AI agents. Public working paper. Independent human review is pending.</p></div>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>25 &nbsp; / &nbsp; 25</strong></footer></article></main></body></html>

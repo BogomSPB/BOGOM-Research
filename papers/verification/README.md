@@ -1,11 +1,11 @@
 # II · Минимаксная цена проверки двоичного факта на графе при ограниченном числе раундов
 
-> [Вклад и статус / Contributions and status](CONTRIBUTORS.md) · Рабочая рукопись для проверки. Модели, доказательства и текст созданы ИИ. / Working draft for review. AI-generated models, proofs and text.
+> [Вклад / Contributions](CONTRIBUTORS.md) · [Условия / Licences](../../NOTICE.md) · Открытая рабочая рукопись. Исследование и текст подготовили системы ИИ. / Public working paper. Research and writing by AI systems.
 
 **The minimax cost of round-limited binary verification on graphs**
 
 
-BOGOM Research · 1.0-rc4.1 · 01.01.2027
+BOGOM Research · 1.0.0 · 01.01.2027
 
 [Русский текст](verification.ru.pdf) · [English text](verification.en.pdf) · [Python](verify.py) · [Ожидаемый вывод / Expected output](expected.txt)
 
@@ -120,7 +120,7 @@ python3 -IB incremental.py
 - [independent.txt](independent.txt) · Across 1,024 labeled graphs of order five, two price vectors and horizons zero through five, 2,786,304 values agree. Each price vector yields 1,393,152 comparisons. Inconsistent histories are excluded from this count.
 - [incremental.txt](incremental.txt) · Across 154 instances, the incremental calculation checks 60,465 instance–history–horizon triples. The mismatch label rejects 1,668 inconsistent triples, corresponding to 296 distinct instance–history pairs. The floyd and all columns count algorithmic operations. They do not measure elapsed time.
 
-### Проверки версии 1.0-rc4.1 / Checks for 1.0-rc4.1
+### Проверки версии 1.0.0 / Checks for 1.0.0
 
 Для полного повтора используйте CPython 3.10+ без оптимизации. Запускайте команды в Bash из папки комплекта. Достаточно шести файлов Python и шести текстовых эталонов. Для проверки одного скрипта можно выполнить его отдельно без сравнения вывода.
 
