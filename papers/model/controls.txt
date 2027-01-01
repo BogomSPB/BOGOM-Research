@@ -1,0 +1,11 @@
+world 0 | test 3 axis 3 | w 0.66288356 -> 0.28 | x +0.06346380 -> -0.31673405 | batch sign +1
+world 5 | w[6] 0.402 | x[49,6] -0.069025914 | min slack 0.003926928
+world 5 | w[6] 0.403 | x[49,6] -0.068202774 | min slack 0.003926928
+world 5 | w[6] 0.573 | x[49,6] +0.071730963 | min slack 0.003926928
+world 5 | w[6] 0.574 | x[49,6] +0.072554103 | min slack 0.003926928
+issued/16384 | 16+1, prefix, batch 16299 16364 16383 | errors 0
+max |z-center| < 1e-8 on generator
+max abs errors on 65536 components | original, zero, direct 8, direct 2
+6.55e-15 6.44e-15 5e-15 5.55e-16
+shared weights within each world | opposite test signs 256/512
+OK

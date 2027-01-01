@@ -1,0 +1,5 @@
+signs, issued, wrong, reversed wrong, decimal response entries, max abs
+16384 16265 15522 743 65536 6.55E-15
+402 x[49,6] -0.06902591409296625 minimum slack across 640 bounds 0.003926927592184725
+574 x[49,6] 0.07255410307357016 minimum slack across 640 bounds 0.003926927592184725
+different signs (including calibration offset) [(49, 6)]

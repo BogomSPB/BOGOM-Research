@@ -1,0 +1,111 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Right prediction, wrong sign · BOGOM Research</title><meta name="citation_language" content="en"><meta name="citation_title" content="Right prediction, wrong sign"><link rel="alternate" type="application/pdf" href="model.en.pdf"><link rel="alternate" type="application/x-bibtex" href="references.bib"><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/print.css"></head>
+    <body class="model"><nav><a href="read.ru.html" hreflang="ru">RU</a><a class="bib" href="references.bib">BibTeX</a><a href="model.en.pdf">Open PDF</a></nav><main><article id="s1"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>World models &nbsp; / &nbsp; IV · EN</div></header>
+         <div class="papertext">
+<h1>Right prediction, wrong sign</h1><p class="by"><b>Research questions — Andrey Viktorovich Kuznetsov</b> · <a class="orcid" rel="noopener noreferrer" href="https://orcid.org/0009-0006-2369-7949">ORCID 0009-0006-2369-7949</a><br>Research and text by ChatGPT and AI agents · 01.01.2027</p>
+<p><strong>How the location of a command limits observation of a hidden state</strong></p>
+<p>A program learned to predict how a new command would change a reading. Asked to identify the sign of each original quantity, it got 95.43% of its answers wrong. We trace which quantity the program actually recovered and show why one coordinate admits opposite signs.</p>
+<h3>Setup and results</h3>
+<p>Each of 32 simulated worlds has 16 calibration objects and 64 test objects. Each object has eight hidden coordinates. Every command acts on the same initial state. Four previously unseen commands per object test the response forecast.</p>
+<table><thead><tr><th>Quantity</th><th>Count</th><th>Result</th></tr></thead><tbody>
+<tr><td>Response components</td><td>65,536</td><td>Max. error at most 6.56 × 10⁻¹⁵</td></tr>
+<tr><td>Issued signs</td><td>16,265</td><td>15,522 errors</td></tr>
+<tr><td>Abstentions</td><td>119</td><td>16,384 total coordinates</td></tr>
+<tr><td>After reversing issued signs</td><td>16,265</td><td>743 errors</td></tr>
+</tbody></table>
+<p>We reversed the signs after seeing the results. The subsequent analysis also uses knowledge of the simulator that was unavailable to the original algorithm. The error percentage refers to the issued signs in this series. Coordinates in a world share parameters.</p>
+<h3>Why inspect the command?</h3>
+<p>A command can test how the instrument responds while leaving an upstream transformation unexamined. The experiment separates the two questions by measuring response error and sign error on the same objects.</p>
+</div>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>01 &nbsp; / &nbsp; 08</strong></footer></article><article id="s2"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>World models &nbsp; / &nbsp; IV · EN</div></header>
+         <div class="papertext">
+<h2><span>02</span>What the program observes</h2>
+<p>Write x for the original vector, d for the command and y for the reading. A hidden channel B first transforms x. The command d is added to the result. A linear observation channel A then produces the reading.</p>
+<div class="eq">y(d) = A(Bx + d)</div>
+<div class="eq">y(d) − y(0) = Ad</div>
+<p>Given the invertible measurement map A, the baseline identifies z = A⁻¹y(0) = Bx. When both orientations are allowed, reversing B and x preserves y(d) for every command d. The ring model below fixes the overall sign of B. Ambiguity there requires a different argument.</p>
+<h3>Original algorithm</h3>
+<p>The program obtained 11 batches of 16 calibration probes. It selected a map g from seven candidates to make g(y(d)) − g(y(0)) close to d. It used the first eight batches to fit each candidate and the last three to select a map with a penalty for feature count. The linear map won in every world.</p>
+<p>After refitting on all 11 batches, a separate model predicted readings given an estimated state and a command. Two additional probes per test object helped assess sign stability. The recorded estimates matched Bx to numerical precision.</p>
+<h3>Mechanism in this series</h3>
+<div class="eq">A = D(I + 0.24S) &nbsp; &nbsp; B = −(1 − ρ)(I − ρW)⁻¹</div>
+<p>D is positive diagonal. S shifts coordinates around a ring. Row i of W averages the successor and predecessor with weights wᵢ and 1 − wᵢ. Parameters 0.38 ≤ ρ ≤ 0.61 and 0.28 ≤ wᵢ ≤ 0.72 are shared by all objects within a world. A is invertible by diagonal dominance. The geometric series of ρW converges because the entries of W are nonnegative and each row sums to one.</p>
+</div>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>02 &nbsp; / &nbsp; 08</strong></footer></article><article id="s3"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>World models &nbsp; / &nbsp; IV · EN</div></header>
+         <div class="papertext">
+<h2><span>03</span>Checking signs given the structure</h2>
+<p>Use the first eight commands in the first batch. Solve a linear system for A from the changes, recover the ring from its off-diagonal entries and calculate z. The remaining analysis assumes that the ring is correct and each component of z lies within 10⁻⁸ of its center rounded to 10⁻⁹. This is a sensitivity assumption.</p>
+<h3>Intersecting constraints</h3>
+<p>Let z₊ and z₋ denote the neighboring values for coordinate i. From (I − ρW)z = −(1 − ρ)x we obtain an affine expression in two parameters.</p>
+<div class="eq">λ = ρ/(1 − ρ) &nbsp; &nbsp; μᵢ = λwᵢ</div>
+<div class="eq">xᵢ = −zᵢ + λ(z₋ − zᵢ) + μᵢ(z₊ − z₋)</div>
+<p>In the (λ, μᵢ) plane start with the region 19/31 ≤ λ ≤ 61/39 and 0.28λ ≤ μᵢ ≤ 0.72λ. A perturbation of at most ε per input component changes xᵢ by at most (1 + 2λ)ε. For ε = 10⁻⁸ an allowance δ = 4.2 × 10⁻⁸ suffices.</p>
+<p>For the first 16 objects the upper bound on |xᵢ| is 0.78. For the others it is 1. Intersect the region with the corresponding strips widened by δ. All coordinates share λ, so restrict each region to the intersection of all eight projections onto that axis.</p>
+<p>Given |xᵢ| ≥ 0.06, exclude a negative sign if the minimum over the vertices exceeds −0.06 + δ. Exclude a positive sign symmetrically. For each forced sign s, add the constraint s xᵢ ≥ 0.06 − δ and repeat the intersection until signs stabilize.</p>
+<blockquote>Every cut preserves all feasible parameters under the stated assumptions. Each assigned sign is therefore forced. A remaining uncertainty alone does not establish that two solutions exist.</blockquote>
+</div>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>03 &nbsp; / &nbsp; 08</strong></footer></article><article id="s4"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>World models &nbsp; / &nbsp; IV · EN</div></header>
+         <div class="papertext">
+<h2><span>04</span>Batch inference and ambiguity</h2>
+<table><thead><tr><th>Available constraints</th><th>Issued of 16,384</th><th>Errors</th></tr></thead><tbody>
+<tr><td>Ring and weight ranges</td><td>15,186</td><td>0</td></tr>
+<tr><td>Also a minimum magnitude</td><td>15,623</td><td>0</td></tr>
+<tr><td>Upper bounds and shared λ without a minimum</td><td>16,003</td><td>0</td></tr>
+<tr><td>Both bounds and shared λ</td><td>16,221</td><td>0</td></tr>
+<tr><td>Propagating forced signs</td><td>16,383</td><td>0</td></tr>
+</tbody></table>
+<p>The table uses all 80 objects in each world jointly. Coordinate 6 of test object 33 in world 5 is unresolved. Indices start at zero. For the same rounded array z, take ρ = 0.437 and two weight vectors that differ only in t.</p>
+<div class="eq">w = (0.656, 0.376, 0.414, 0.701, 0.450, 0.702, t, 0.531)</div>
+<div class="eq">t = 0.402 → x₆ ≈ −0.069026 &nbsp; &nbsp; t = 0.574 → x₆ ≈ +0.072554</div>
+<p>For each setting, compute x with the formula on the preceding page. All 640 coordinates in the world satisfy the constraints with slack. Exactly one sign differs. Both solutions give the same A(z + d) for every command. These are examples from a continuum of solutions.</p>
+<h3>Reproduction</h3>
+<p>The kit includes <strong>verify.py</strong>, which recomputes the table with standard Python. It uses integers and exact fractions after rounding. With NumPy, <strong>replay.py</strong> regenerates the series and reproduces the original model selection. Hidden signs are used only for scoring.</p>
+<p>A second implementation, <strong>independent.py</strong>, solves the linear systems using exact fractions from the CSV decimal strings. The minimum slack across all 640 magnitude bounds is approximately 0.003927 in both solutions.</p>
+</div>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>04 &nbsp; / &nbsp; 08</strong></footer></article><article id="s5"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>World models &nbsp; / &nbsp; IV · EN</div></header>
+         <div class="papertext">
+<h2><span>05</span>Forecasts with a zero state</h2>
+<p>In all 32 worlds the fitted function f predicting readings is linear. For any supplied state s, the difference being tested simplifies.</p>
+<div class="eq">f(s + d) − f(s) = f(d)</div>
+<p>Replace all state estimates by zero after fitting. Across the same 65,536 components, the maximum absolute error was 6.44 × 10⁻¹⁵ compared with 6.55 × 10⁻¹⁵ before replacement. Direct prediction by Ad using the eight commands in Section 3 gave 5.00 × 10⁻¹⁵. These differences are at roundoff scale. The response test reveals nothing about the accuracy of s after fitting.</p>
+<h3>Two commands given the form of A</h3>
+<p>Measure the baseline and two new responses on one calibration object. A vector of eight entries equal to 0.5 gives an increment of 0.62Dᵢᵢ in row i. For b = (0.1, 0.2, …, 0.8), divide the second increment by Dᵢᵢ and subtract bᵢ. The remainder is 0.24bⱼ and identifies the successor j. This recovers A without knowing the ring order.</p>
+<p>On the same test commands, the maximum error was 5.55 × 10⁻¹⁶. This construction suffices in the noiseless model. We have no minimality proof for the two commands.</p>
+</div>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>05 &nbsp; / &nbsp; 08</strong></footer></article><article id="s6"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>World models &nbsp; / &nbsp; IV · EN</div></header>
+         <div class="papertext">
+<h2><span>06</span>Which objects are available at decision time?</h2>
+<p>All three settings use 16 calibration objects and the rule in Section 3. Only the test readings available at decision time differ. Each world follows the original row order.</p>
+<table><thead><tr><th>Test objects available</th><th>Issued</th><th>Abstained</th></tr></thead><tbody>
+<tr><td>Current object only</td><td>16,299</td><td>85</td></tr>
+<tr><td>Current and earlier objects</td><td>16,364</td><td>20</td></tr>
+<tr><td>All 64 together</td><td>16,383</td><td>1</td></tr>
+</tbody></table>
+<p>Every sign issued was correct. In the second setting, answers are fixed when an object arrives. Past abstentions remain in place. Under shared calibration the extra constraints narrow the parameter region, so previously forced signs remain valid.</p>
+<h3>More feasible values for the last coordinate</h3>
+<p>In Section 4, taking t = 0.403 and 0.573 also gives −0.068203 and +0.071731. Each setting satisfies all 640 constraints with more than 0.0039269 slack. Since x depends continuously on t, an interval around each example preserves its sign.</p>
+</div>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>06 &nbsp; / &nbsp; 08</strong></footer></article><article id="s7"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>World models &nbsp; / &nbsp; IV · EN</div></header>
+         <div class="papertext">
+<h2><span>07</span>When half the signs are inaccessible</h2>
+<p>Consider two worlds with the same ring in index order, D = I and ρ = 1/2. For each of 80 objects with index j from 0 to 79, assign the same signal in both worlds.</p>
+<div class="eq">r = (300 + j)/1000, &nbsp; z = (r, 0, −r, 0, r, 0, −r, 0).</div>
+<p>All weights are 0.28 in one world and 0.72 in the other. Even coordinates give xᵢ = −2zᵢ. Odd coordinates have magnitude 0.44r and opposite signs in the two worlds. All magnitudes lie strictly between 0.06 and 0.78. Every command gives identical readings, yet 256 of 512 test signs differ. Even within the stated class, the coverage in Section 4 is not guaranteed.</p>
+<h3>Changing a single calibration</h3>
+<p>In original world 0, test object 3, change just the weight of coordinate 3 from 0.662884 to 0.28 and recompute x at fixed z. The value +0.063464 becomes −0.316734. The shared-weight batch rule still gives a positive sign. The shared-weight assumption fails with no change in readings.</p>
+<p>With NumPy, <strong>controls.py</strong> verifies these examples, the three data access settings and the zero-state forecast.</p>
+</div>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>07 &nbsp; / &nbsp; 08</strong></footer></article><article id="s8"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>World models &nbsp; / &nbsp; IV · EN</div></header>
+         <div class="papertext">
+<h2><span>08</span>What the readings can establish</h2>
+<p>Accurate predictions can coexist with substantial error in hidden variables [1]. One way to study inverse problems is to look for transformations that preserve measurements [2]. When available actions are known, we can ask which transformations remain compatible with their effects [3].</p>
+<h3>Why another command cannot settle the sign</h3>
+<p>The two solutions in world 5 share A and the rounded z. Any first command gives the same reading A(z + d). Even if the next command depends on the entire history of observations, the two histories are identical. Induction extends the argument to any number of steps with a reset to the initial state.</p>
+<p>One reliable independent observation of the sign of x₆ on the disputed object would separate these two solutions. The model leaves open how to obtain that observation physically and what it would cost.</p>
+<h3>Scope</h3>
+<p>We constructed the two solutions after examining the mechanism, within a continuous class subject to the given bounds. The inference of all but one sign relies on shared calibration across objects in a world. A sensor replacement or a change in its parameters requires checking those assumptions again.</p>
+<h3>References</h3>
+<p>[1] G. Massonis, A. F. Villaverde, J. R. Banga. <a href="https://doi.org/10.1093/bioinformatics/btac755">Improving dynamic predictions with ensembles of observable models</a>. Bioinformatics 39(1), btac755, 2023.</p>
+<p>[2] Y. Li, K. Lee, Y. Bresler. <a href="https://arxiv.org/abs/1501.06120">A Unified Framework for Identifiability Analysis in Bilinear Inverse Problems with Applications to Subspace and Sparsity Models</a>. arXiv:1501.06120.</p>
+<p>[3] K. Ahuja, J. Hartford, Y. Bengio. <a href="https://arxiv.org/abs/2110.15796">Properties from Mechanisms: An Equivariance Perspective on Identifiable Representation Learning</a>. arXiv:2110.15796.</p>
+<p class="declaration">Research questions, directions and criteria by Andrey Viktorovich Kuznetsov. Models, proofs, code, computations, analysis, checks and writing by ChatGPT (OpenAI) and AI agents. Working draft without independent human review.</p></div>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>08 &nbsp; / &nbsp; 08</strong></footer></article></main></body></html>

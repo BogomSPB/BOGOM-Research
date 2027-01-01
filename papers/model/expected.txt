@@ -1,0 +1,7 @@
+w[6] = 0.402 | x[49,6] = -0.069025914 | 640 bounds OK
+w[6] = 0.574 | x[49,6] = +0.072554103 | 640 bounds OK
+issued 16265/16384 | abstentions 119 | wrong 15522 (95.43%) | reversed errors 743
+response components 65536 | mean abs 4.1832e-16 | max abs 6.5503e-15
+conditional signs 15186 15623 16003 16221 16383 | errors 0 at every stage
+unresolved (world, test, axis) [(5, 33, 6)]
+OK

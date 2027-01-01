@@ -1,0 +1,110 @@
+@font-face{font-family:Onest;src:url(onest.woff2);font-weight:100 900;font-display:block}
+@font-face{font-family:Jet;src:url(JetBrainsMono.woff2);font-weight:100 800;font-display:block}
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;color:#09172b;background:#e6ecf4;font:400 11.6pt/1.53 Onest,sans-serif;letter-spacing:-.006em;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{width:min(210mm,100%);background:white;position:relative;margin:20px auto;padding:14mm 19mm 15mm;break-after:page;min-height:296mm;display:flex;flex-direction:column}
+article:last-of-type{break-after:auto}
+header,footer,nav,.bigstat{display:flex;align-items:center;justify-content:space-between}
+header,footer,small{font:500 9pt/1.4 Jet,monospace;color:#475f7e}
+header{margin-bottom:1.55em;padding-bottom:1.4em;position:relative;text-transform:uppercase;letter-spacing:.04em}
+header img{width:37mm;height:8mm}
+header:after{content:'';position:absolute;inset:auto 0 0 0;height:2px;background:linear-gradient(90deg,#793bc8,#278bfc 12%,#1dc3cf 24%,#cadae8 24%,#cadae8)}
+footer{margin-top:auto;border-top:1px solid #d5deeb;padding-top:1.1em}
+footer strong{font-weight:600;color:#415c7b}
+h1,h2,h3,p,blockquote,.eq{margin:0}
+h1,h2,h3{font-weight:620;letter-spacing:-.036em;line-height:1.14;text-wrap:balance}
+h1{font-size:29pt;line-height:1.085;margin:3mm 0 0}
+h2{font-size:21.7pt;margin:3mm 0 6mm}
+h2 span{color:#3f54a7;font:500 13pt/1 Jet;margin-right:4mm;vertical-align:3px}
+.by{font-size:10pt;color:#485d7d;font-weight:510;margin:3mm 0 6mm}
+.by+p{font-size:13.6pt;font-weight:510;line-height:1.33;color:#133968;margin:0 0 5mm}
+.by+p strong{font-weight:550}
+h3{font-size:14pt;margin:1.05em 0 .4em;color:#173b6d}
+p{margin:0 0 .75em;text-wrap:pretty;overflow-wrap:anywhere}
+strong{font-weight:630}
+sub,sup{font-size:73%;line-height:0}
+blockquote{border-left:3px solid #257eb8;background:#eef7ff;margin:10px 0;padding:10px 14px}
+.num,.eq,.bigstat b{font-family:Jet,'STIX Two Math','Apple Symbols',sans-serif}
+.eq{font-size:.94em;color:#142e64;line-height:1.55;padding:.53em .8em;border-left:2px solid #7d9cef;background:#f3f7fc;overflow-wrap:anywhere;margin:10px 0}
+.eq+.eq{margin-top:-10px;padding-top:0}
+table{width:100%;margin:1em 0 1.1em;border-collapse:collapse;font:440 .91em/1.3 Onest,sans-serif;font-variant-numeric:tabular-nums}
+th,td{text-align:right;border-bottom:1px solid #cedbe9;padding:.56em .32em}
+th{background:#edf4fc;font-weight:600;color:#173b6d}td:first-child,th:first-child{text-align:left}
+a{color:#075989;text-decoration:underline;text-underline-offset:.14em}
+nav{width:min(210mm,100%);margin:0 auto;padding:13px 15px;gap:12px}
+nav a{text-decoration:none;min-height:44px;display:flex;align-items:center;font-size:16px}
+nav a:first-child{margin-right:auto}
+.fig{width:100%;display:block;margin:1.25em 0}
+.bigstat{background:#eef4fc;display:grid;grid-template-columns:repeat(3,1fr);margin:14px 0;padding:14px;border-radius:12px;gap:12px}
+.bigstat div{text-align:center;border-left:1px solid #cbd9ed}
+.bigstat div:first-child{border:0}.bigstat b{display:block;color:#193e82;font-size:1.5em}
+article:last-child p{font-size:.94em;line-height:1.45}
+.papertext{padding-bottom:10px}
+@media print{body{background:white}nav{display:none}article{width:210mm;height:296.8mm;margin:0;min-height:0;break-inside:avoid}header,footer,.papertext{flex-shrink:0}}
+@media screen and (max-width:790px){body{font-size:17px}article{padding:24px 5%;min-height:0}header{font-size:10px;gap:12px;text-align:right}header img{width:128px}footer{margin-top:24px;font-size:10px}h1{font-size:32px}h2{font-size:26px}h2 span{font-size:15px}.eq{font-size:.88em}table{font-size:13px;overflow-wrap:anywhere}nav a{font-size:14px}th,td{padding:6px 3px}}
+
+article:first-child .papertext{font-size:11.35pt}
+article:first-child .bigstat{margin-block:8px;padding:8px}
+article:first-child .by+p{font-size:13.05pt;margin-bottom:3.6mm}
+article:first-child h3{margin-top:.95em}
+article:first-child h1{margin-top:1mm}
+@media print{article:not(:first-child) .papertext{font-size:11.85pt}article:last-child p{font-size:.98em}article:nth-child(10) .papertext{font-size:11.5pt}}
+
+/* The same source feeds the screen reader and the A4 edition. */
+.by .orcid{font:500 9pt/1.5 Jet,monospace;text-decoration:none}
+.by b{font-weight:620;color:#15345e}
+header .issue{font-size:9pt}
+nav{flex-wrap:wrap;justify-content:flex-end}
+nav a{font:500 13px/1.35 Onest,sans-serif}
+article .papertext a{overflow-wrap:anywhere}
+article.verification,.verification article,.trees article{font-variant-numeric:tabular-nums}
+.papertext ul,.papertext ol{padding-inline-start:1.55em}
+.papertext li{margin:.3em 0}
+.papertext pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:10px 12px;background:#f2f6fc}
+.papertext code,.papertext pre{font:500 .9em/1.42 Jet,monospace}
+.papertext .declaration{font-size:.89em;line-height:1.38;color:#354966}
+@media print{
+  .verification h1,.trees h1{font-size:24pt;line-height:1.08;letter-spacing:-.036em}
+  article:first-child .by{margin:3mm 0 4.5mm;font-size:10pt}
+  .papertext h2{line-height:1.08}
+  .by .orcid{font:500 9.5pt/1.35 Jet,monospace}
+  .papertext h2 span{vertical-align:2px}
+  .papertext{padding:0 0 4px;line-height:1.465}
+  .papertext p{margin-bottom:.7em}
+  .papertext p:last-child{margin-bottom:0}
+  .verification article:last-child p,.trees article:last-child p{font-size:.95em;line-height:1.34;margin:0 0 .62em;padding-left:2.1em;text-indent:-2.1em}
+  .papertext .eq{font-size:.92em;line-height:1.45}
+  .papertext h3{margin-top:.92em}
+  .papertext .declaration{margin:2mm 0 0}
+}
+@media screen and (max-width:790px){
+    nav{gap:4px 12px;font-size:13px;padding:8px 5%}
+    nav a{min-height:36px;font-size:14px}
+    .by .orcid{font-size:12px}
+    .papertext,.papertext h1,.papertext h2,.papertext h3,nav a{overflow-wrap:anywhere;min-width:0}
+    article:first-child .papertext{font-size:16px}
+    .papertext h1{font-size:clamp(24px,6.7vw,32px)}
+    .papertext .eq{font-size:.86em}
+    .papertext table{word-break:normal;overflow-wrap:anywhere}
+    .papertext .fig{max-width:100%}
+    footer,header{gap:10px}
+    header div{overflow-wrap:anywhere}
+}
+@media screen and (max-width:380px){header img{width:98px}header{font-size:9px}.papertext th,.papertext td{padding:5px 1.5px}footer{font-size:9px}}
+.verification article:last-child .declaration,.trees article:last-child .declaration{padding:9px 0 0;border-top:1px solid #d5deeb;text-indent:0;font-size:.86em}
+@media print{
+  .verification article:first-child h1,.trees article:first-child h1{font-size:26pt}
+  .verification article:first-child .papertext,.trees article:first-child .papertext{font-size:11.9pt}
+  .verification article:last-child .papertext,.trees article:last-child .papertext{font-size:12.5pt;line-height:1.55}
+  article:not(:first-child):not(:last-child) .papertext{font-size:12pt;line-height:1.53}
+  .trees article:nth-child(14) .papertext,.verification article:nth-child(16) .papertext{font-size:11.45pt;line-height:1.44}
+  .fig.overview{margin:4.7mm 0 0}
+}
+@media print {
+ .trees article:nth-child(n+16):nth-child(-n+20) .papertext,.trees article:nth-child(22) .papertext,.trees article:nth-child(25) .papertext,.model article:nth-child(n+5):nth-child(-n+7) .papertext,.echo article:nth-child(n+8):nth-child(-n+10) .papertext,.verification article:nth-child(21) .papertext,.verification article:nth-child(23) .papertext{font-size:13.6pt;line-height:1.67}
+ .trees article:first-child .papertext{font-size:11.6pt}
+}
+
+.by{font-size:9.35pt}
+@media screen and (max-width:790px){.by{font-size:14px}}
