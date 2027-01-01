@@ -1,0 +1,5 @@
+# Preserve the byte-for-byte reference outputs, PDF files and font assets.
+* -text
+*.pdf binary
+*.gz binary
+*.woff2 binary
