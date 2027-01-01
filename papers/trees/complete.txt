@@ -1,0 +1,10 @@
+ALL competitors
+answer matrices 120592 excluded sets 100040 minimal 30 [(5, 1), (6, 11), (7, 11), (8, 2), (9, 4), (10, 1)]
+unique 5 171 [(0, 4), (1, 4), (2, 4), (3, 4), (4, 4)]
+unique 6 143 [(0, 2), (1, 2), (2, 4), (3, 4), (4, 2), (4, 4)]
+SUPPLIED competitors
+answer matrices 24 excluded sets 100040 minimal 30 [(5, 1), (6, 11), (7, 11), (8, 2), (9, 4), (10, 1)]
+unique 5 171 [(0, 4), (1, 4), (2, 4), (3, 4), (4, 4)]
+unique 6 143 [(0, 2), (1, 2), (2, 4), (3, 4), (4, 2), (4, 4)]
+spurious certificates among supplied-list hits 0
+OK

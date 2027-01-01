@@ -1,0 +1,12 @@
+three-constant swap example | required tests 4 | q=2 words upper 4
+joint closure {'targets': 136, 'rivals': 8552, 'shifts': 120, 'joint_tuples': 9524, 'disagreement_supports': 6277}
+matching certificate | m=2..32 | label and path cases 45756 survivors 0
+m 2 q 3 lower 6 upper 8 rivals 6
+m 3 q 4 lower 11 upper 13 rivals 11
+m 4 q 5 lower 17 upper 19 rivals 17
+m 8 q 9 lower 51 upper 53 rivals 51
+m 12 q 13 lower 101 upper 103 rivals 101
+m 16 q 17 lower 167 upper 169 rivals 167
+m 24 q 25 lower 347 upper 349 rivals 347
+m 32 q 33 lower 591 upper 593 rivals 591
+OK

@@ -1,0 +1,3 @@
+small minimal targets 26900
+extremal targets 198 binary balanced tables 33
+unary and nullary control OK

@@ -1,0 +1,5 @@
+rejected corrupt certificates 18
+nonreflexive label rejected
+unary 1001 labels 1001 contexts 1 cells 1001 pruned 1001
+unary 1001 labels 2 contexts 1000 cells 501500 pruned 501499
+OK

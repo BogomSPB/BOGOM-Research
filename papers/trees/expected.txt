@@ -1,0 +1,18 @@
+n d h | minimum leaves | minimum path | distinct subtrees in witness
+2 2 2 | 2 | 2 | 2
+4 2 2 | 20 | 6 | 6
+5 2 2 | 44 | 8 | 8
+5 3 3 | 297 | 7 | 7
+5 3 5 | 81 | 5 | 5
+10 2 2 | 1532 | 18 | 18
+16 6 2 | 3291294891996 | 30 | 30
+Parameter triples: 600 | cells: 42500 | also checked by tuple enumeration: 84
+Five states | hole E2 E3 E4
+t0 0 0 - -
+t1 1 0 - -
+t2 - 1 0 -
+t3 - 1 1 0
+t4 - 1 1 1
+Cells 20 -> 12 | total leaves 344 -> 198 | largest 44
+Minimum cells for common-column pairwise separation: 12
+OK

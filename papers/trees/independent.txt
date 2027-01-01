@@ -1,0 +1,3 @@
+{'targets': 26900, 'pairs': 457300, 'worst leaves': 8, 'worst path': 4}
+example 5 2 2 (44, 8)
+extremal pairs 198

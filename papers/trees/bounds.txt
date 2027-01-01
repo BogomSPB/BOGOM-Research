@@ -1,0 +1,14 @@
+k=1 reduced core subsets of size at most 3 42
+n,h 3 2 rivals 2 example LB 2 general UB 4
+n,h 5 2 rivals 9 example LB 9 general UB 13
+n,h 5 3 rivals 9 example LB 8 general UB 9
+n,h 5 4 rivals 5 example LB 5 general UB 6
+n,h 8 2 rivals 27 example LB 27 general UB 34
+n,h 8 3 rivals 36 example LB 26 general UB 27
+n,h 8 7 rivals 8 example LB 8 general UB 9
+n,h 18 2 rivals 152 example LB 152 general UB 169
+n,h 18 3 rivals 256 example LB 151 general UB 152
+n,h 18 17 rivals 18 example LB 18 general UB 19
+{'targets': 136, 'rivals': 8432, 'product_states': 738260}
+word DFA reset checks {'targets': 16, 'rivals': 952, 'product_states': 106556}
+OK
