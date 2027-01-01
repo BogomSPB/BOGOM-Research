@@ -1,0 +1,27 @@
+known one shot | passed, mean MAE, max MAE, max conditional bound at 3 sigma
+main 24/24 0.006957 0.018716 0.057472
+followup 64/64 0.007312 0.025649 0.066444
+fresh 64/64 0.006583 0.033704 0.091786
+outside archive | exact one-shot example OK
+fixed seed 945 | random second codes 1/24 | library distinct 2034/2048
+mean NRMSE | original, quadratic, polarity, both
+768 actions | zero 124 | within-receiver distinct sum 604 | selected match 30
+main singles 0.079354 0.064940 0.046346 0.044737
+main library 0.076281 0.062280 0.042038 0.041040
+main synthesis 0.075830 0.061778 0.042011 0.039919
+singles[1] vs synthesis[0] | wins 20/24 | paired wins 10/12
+singles[3] vs synthesis[0] | wins 24/24 | paired wins 12/12
+singles[3] vs synthesis[3] | wins 0/24 | paired wins 0/12
+fresh singles 0.077152 0.065314 0.046437 0.045522
+fresh library 0.074804 0.063173 0.042521 0.042296
+fresh synthesis 0.074555 0.062408 0.042562 0.041416
+singles[1] vs synthesis[0] | wins 58/64 | paired wins 32/32
+singles[3] vs synthesis[0] | wins 64/64 | paired wins 32/32
+singles[3] vs synthesis[3] | wins 7/64 | paired wins 3/32
+distinct nonzero effects | 24 receivers x 32 actions | 8 bank draws per receiver
+means | singles, synthesis 0.041770 0.039613
+random means by repeat 0.265685 0.267069 0.353411 0.312475 0.244960 0.350740 0.235742 0.367414
+random grand mean 0.299687 receiver means below synthesis 0 / 24
+library means by repeat 0.038446 0.038619 0.038785 0.039919 0.038428 0.038641 0.038437 0.038477
+library grand mean 0.038719 receiver means below synthesis 10 / 24
+OK
