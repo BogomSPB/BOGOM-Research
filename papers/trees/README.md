@@ -1,6 +1,6 @@
 # III · Точные границы числа листьев для проверки числа состояний детерминированных древесных автоматов
 
-> [Вклад и статус / Contributions and status](CONTRIBUTORS.md) · Рабочая рукопись для проверки. Модели, доказательства и текст созданы ИИ. / Working draft for review. AI-generated models, proofs and text.
+> [Вклад / Contributions](CONTRIBUTORS.md) · [Условия / Licences](../../NOTICE.md) · Открытая рабочая рукопись. Исследование и текст подготовили системы ИИ. / Public working paper. Research and writing by AI systems.
 
 **Sharp leaf bounds for certifying the state complexity of deterministic tree automata**
 
@@ -80,7 +80,7 @@ tests = build(labels, ops)
 print(tests)
 ```
 
-## Дополнительные проверки / Additional checks · 1.0-rc4.1 · 01.01.2027
+## Дополнительные проверки / Additional checks · 1.0.0 · 01.01.2027
 
 ```sh
 python3 -IB bounds.py
