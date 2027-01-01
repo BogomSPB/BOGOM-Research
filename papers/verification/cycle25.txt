@@ -1,0 +1,4 @@
+budget 16 | maximum capacity 23 | required 25
+terminal transcripts by cost {12: 3072, 15: 360, 16: 3124, 17: 2688}
+impossible by round {2: 512, 3: 4228}
+ambiguous leaves 0 | minimax 17 | OK

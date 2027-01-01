@@ -1,0 +1,18 @@
+five-cycle + leaf | worlds = 38
+rounds = 1 | fixed = 50 | at most one update = 50
+rounds = 2 | fixed = 40 | at most one update = 50
+rounds = 3 | fixed = 31 | at most one update = 50
+optimal first batches at r=3: [(2, 5), (3, 5)]
+labelled graphs of orders 1..4 = 75
+instances = 153
+inadmissible = 392
+values = 63012
+known = 31152
+infinite = 21795
+plans = 10065
+runs = 42834
+unit = 26364
+odd-cycle + leaf formula checks = 200
+extra 32 graphs | values, positive finite, infinite = 144512 16131 27573
+empty history | solvable, strict savings in rounds 2, 3 = 23 1 0
+OK

@@ -1,0 +1,4 @@
+vectors per truth 167761
+live prefixes by (static truths, third batch size) {(0, 3): 60, (0, 4): 220, (0, 5): 168, (1, 4): 64}
+terminal transcripts by cost {12: 3072, 15: 360, 16: 3124, 17: 2688}
+all feasible truth sets agree | worst bill 17 | OK

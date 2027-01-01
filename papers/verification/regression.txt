@@ -1,0 +1,5 @@
+integer triangle | scaled sum bits 1025 | one batch all vertices | OK
+rational triangle | scaled sum bits 1887 | one batch all vertices | OK
+bipartite path | scaled sum bits 2049 | one batch impossible | OK
+one-pass prices | n = 3 | OK
+leaf mandatory at horizon 3 only among 1..4 | OK

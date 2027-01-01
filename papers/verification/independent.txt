@@ -1,0 +1,2 @@
+(1, 1, 1, 1, 1) {'rejected histories': 16640, 'compared': 1393152, 'infinite': 252956, 'zero': 855156, 'positive': 285040}
+(2, 3, 5, 7, 11) {'rejected histories': 16640, 'compared': 1393152, 'infinite': 252956, 'zero': 855156, 'positive': 285040}
