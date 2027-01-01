@@ -2,7 +2,7 @@
   {
     "id": "echo",
     "number": "I",
-    "version": "1.0-rc4.1",
+    "version": "1.0.0",
     "title": {
       "en": "Two readings for a hidden echo",
       "ru": "Два измерения для скрытого эха"
@@ -19,14 +19,20 @@
       "orcid": "https://orcid.org/0009-0006-2369-7949"
     },
     "research_execution": "ChatGPT (OpenAI) and AI agents",
-    "status": "working draft for review",
-    "derived_from_version": "1.0-rc4",
-    "derived_from_kit_sha256": "aeda028dcc5a1740a6d9a272b50adb328603e955f98cdbb6b20462c80c2f1954"
+    "status": "public working paper",
+    "derived_from_version": "1.0-rc4.1",
+    "release": "https://github.com/BogomSPB/BOGOM-Research/releases/tag/v1.0.0",
+    "source": "https://github.com/BogomSPB/BOGOM-Research/tree/v1.0.0/papers/echo",
+    "licenses": {
+      "research": "CC-BY-4.0",
+      "python": "MIT",
+      "bundled_fonts": "OFL-1.1"
+    }
   },
   {
     "id": "verification",
     "number": "II",
-    "version": "1.0-rc4.1",
+    "version": "1.0.0",
     "title": {
       "en": "The minimax cost of round-limited binary verification on graphs",
       "ru": "Минимаксная цена проверки двоичного факта на графе при ограниченном числе раундов"
@@ -46,14 +52,20 @@
       "orcid": "https://orcid.org/0009-0006-2369-7949"
     },
     "research_execution": "ChatGPT (OpenAI) and AI agents",
-    "status": "working draft for review",
-    "derived_from_version": "1.0-rc4",
-    "derived_from_kit_sha256": "8c6a3b107e31204f22c1342833824d9d27a94de44cb5864803812dc31d335110"
+    "status": "public working paper",
+    "derived_from_version": "1.0-rc4.1",
+    "release": "https://github.com/BogomSPB/BOGOM-Research/releases/tag/v1.0.0",
+    "source": "https://github.com/BogomSPB/BOGOM-Research/tree/v1.0.0/papers/verification",
+    "licenses": {
+      "research": "CC-BY-4.0",
+      "python": "MIT",
+      "bundled_fonts": "OFL-1.1"
+    }
   },
   {
     "id": "trees",
     "number": "III",
-    "version": "1.0-rc4.1",
+    "version": "1.0.0",
     "title": {
       "en": "Sharp leaf bounds for certifying the state complexity of deterministic tree automata",
       "ru": "Точные границы числа листьев для проверки числа состояний детерминированных древесных автоматов"
@@ -75,14 +87,20 @@
       "orcid": "https://orcid.org/0009-0006-2369-7949"
     },
     "research_execution": "ChatGPT (OpenAI) and AI agents",
-    "status": "working draft for review",
-    "derived_from_version": "1.0-rc4",
-    "derived_from_kit_sha256": "57068301cbf4b8c8a374ca770b612ecf1e56f2e7c5959107d38c4355b4bbaec6"
+    "status": "public working paper",
+    "derived_from_version": "1.0-rc4.1",
+    "release": "https://github.com/BogomSPB/BOGOM-Research/releases/tag/v1.0.0",
+    "source": "https://github.com/BogomSPB/BOGOM-Research/tree/v1.0.0/papers/trees",
+    "licenses": {
+      "research": "CC-BY-4.0",
+      "python": "MIT",
+      "bundled_fonts": "OFL-1.1"
+    }
   },
   {
     "id": "model",
     "number": "IV",
-    "version": "1.0-rc4.1",
+    "version": "1.0.0",
     "title": {
       "en": "Right prediction, wrong sign",
       "ru": "Точный прогноз, неверный знак"
@@ -100,8 +118,14 @@
       "orcid": "https://orcid.org/0009-0006-2369-7949"
     },
     "research_execution": "ChatGPT (OpenAI) and AI agents",
-    "status": "working draft for review",
-    "derived_from_version": "1.0-rc4",
-    "derived_from_kit_sha256": "256f22cd04af53027cd7deb8cbb6031fa248ea59aa44775b9c14e92842854737"
+    "status": "public working paper",
+    "derived_from_version": "1.0-rc4.1",
+    "release": "https://github.com/BogomSPB/BOGOM-Research/releases/tag/v1.0.0",
+    "source": "https://github.com/BogomSPB/BOGOM-Research/tree/v1.0.0/papers/model",
+    "licenses": {
+      "research": "CC-BY-4.0",
+      "python": "MIT",
+      "bundled_fonts": "OFL-1.1"
+    }
   }
 ]

@@ -1,9 +1,15 @@
 # BOGOM Research · 01
 
+## 1.0.0 · 2027-01-01
+
+First open research edition. Four working papers in English and Russian with proofs, code and synthetic data or generators. The PDF files use embedded outline fonts. Updated contribution statements, reuse terms and versioned citations. Computation scripts, data and reference outputs are unchanged from 1.0-rc4.1.
+
+Первый открытый выпуск. Четыре рабочие рукописи на русском и английском языках с доказательствами, кодом и синтетическими данными или генераторами. PDF содержат встроенные контурные шрифты. Обновлены сведения о вкладе, условиях использования и цитировании. Вычислительные программы, данные и эталонные результаты сохранены из 1.0-rc4.1.
+
+[Release record and publication time / Запись выпуска и время публикации](https://github.com/BogomSPB/BOGOM-Research/releases/tag/v1.0.0)
+
 ## 1.0-rc4.1 · 2027-01-01
 
-Первая редакция исследовательского репозитория. В четыре самостоятельных каталога выделены научные материалы выпуска 01. Уточнён вклад человека и ИИ на титульных страницах, в описаниях, файлах для цитирования и свойствах PDF. Убрано неподтверждённое указание единственного автора статей и кода. Математические тексты, программы, данные и эталоны исходных проверок сохранены. Добавлена единая команда проверки.
+Review snapshot with explicit attribution of human and AI roles and an offline verification command. The date of the snapshot records preparation.
 
-First edition in the research repository. Four self-contained study directories from issue 01. The title pages, disclosures, citation records and PDF metadata distinguish the human contribution from AI execution. The unconfirmed attribution of sole authorship of the manuscripts and software was removed. Mathematical texts, programs, data and reference outputs were preserved. A single verification command was added.
-
-Dates refer to preparation of the working edition. No DOI or publication date has been assigned.
+Редакция для проверки с раздельным указанием вклада человека и ИИ и общей командой повтора. Дата этой редакции относится к подготовке материалов.
