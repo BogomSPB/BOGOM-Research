@@ -1,6 +1,6 @@
 # I · Два измерения для скрытого эха
 
-> [Вклад и статус / Contributions and status](CONTRIBUTORS.md) · Рабочая рукопись для проверки. Модели, доказательства и текст созданы ИИ. / Working draft for review. AI-generated models, proofs and text.
+> [Вклад / Contributions](CONTRIBUTORS.md) · [Условия / Licences](../../NOTICE.md) · Открытая рабочая рукопись. Исследование и текст подготовили системы ИИ. / Public working paper. Research and writing by AI systems.
 
 **Two readings for a hidden echo**
 
@@ -69,7 +69,7 @@ python3 -IB replay.py
 | exp(−d/0.18) + 0.05 | 0.01 |
 | exp(−d/1.5) + 0.1 | 0.07 |
 
-## Дополнительные проверки · 1.0-rc4.1 · 01.01.2027
+## Дополнительные проверки · 1.0.0 · 01.01.2027
 
 ```sh
 python3 -IB controls.py
@@ -126,7 +126,7 @@ In the main echo condition, synthesis used 66 shots for each of the 64 search ob
 - **Scope.** The procedure relies on resets, repeated access to an object and additive responses. Single probes may miss interactions. An indexing error in the first follow-up attempt stopped computation before any plan was produced. It was corrected before scoring, retaining the original seeds and thresholds.
 
 
-### Additional checks · 1.0-rc4.1 · 2027-01-01
+### Additional checks · 1.0.0 · 2027-01-01
 
 Run `python3 -IB controls.py` with NumPy and the adjacent `replay.py`. [Code](controls.py) · [Reference output](controls.txt). Tested with CPython 3.12.16 and NumPy 2.3.5. The script checks selected counts exactly and mean scores within 10⁻⁶. Last digits may vary across linear algebra implementations. It leaves the original 168 rows intact.
 

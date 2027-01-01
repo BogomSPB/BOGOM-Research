@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Two readings for a hidden echo · BOGOM Research</title><meta name="citation_language" content="en"><meta name="citation_title" content="Two readings for a hidden echo"><link rel="alternate" type="application/pdf" href="echo.en.pdf"><link rel="alternate" type="application/x-bibtex" href="references.bib"><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/print.css"></head>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>Two readings for a hidden echo · BOGOM Research</title><meta name="citation_language" content="en"><meta name="citation_title" content="Two readings for a hidden echo"><link rel="alternate" type="application/pdf" href="echo.en.pdf"><link rel="alternate" type="application/x-bibtex" href="references.bib"><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/print.css"></head>
     <body class="echo"><nav><a href="read.ru.html" hreflang="ru">RU</a><a class="bib" href="references.bib">BibTeX</a><a href="echo.en.pdf">Open PDF</a></nav><main><article id="s1"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Active perception &nbsp; / &nbsp; I · EN</div></header>
          <div class="papertext">
 <h1>Two readings for a hidden echo</h1><p class="by"><b>Research questions — Andrey Viktorovich Kuznetsov</b> · <a class="orcid" rel="noopener noreferrer" href="https://orcid.org/0009-0006-2369-7949">ORCID 0009-0006-2369-7949</a><br>Research and text by ChatGPT and AI agents · 01.01.2027</p>
@@ -9,7 +9,7 @@
 <p><strong>Exact limit.</strong> For these 24 receivers and 64 further configurations, we checked the full continuous range of pressures. With known coefficients and the available switches, a single reading at step 5 is insufficient even without noise. Two shots using the selected signals determine the target pressure. With known parameters one shot met the empirical tolerance on all 88 receivers.</p>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 151" class="fig" role="img" aria-label="Same first reading, different second readings"><rect width="640" height="151" rx="14" fill="#f3f7fd"/><text x="158" y="29" text-anchor="middle" fill="#3c5270" font-size="15">Direct signal</text><text x="483" y="29" text-anchor="middle" fill="#3c5270" font-size="15">Pulse sequence</text><path d="M183,87C310,87 302,60 439,60" stroke="#006a9a" stroke-width="2.6" fill="none"/><path d="M183,87C310,87 302,114 439,114" stroke="#7246bd" stroke-width="2.6" fill="none"/><circle cx="180" cy="87" r="6" fill="#081b38"/><text class="num" font-size="20" x="57" y="94" fill="#081b38">1.37494</text><circle cx="437" cy="60" r="6" fill="#006a9a"/><text class="num" font-size="20" x="453" y="67" fill="#006a9a">−0.71692</text><circle cx="437" cy="114" r="6" fill="#7246bd"/><text class="num" font-size="20" x="453" y="121" fill="#7246bd">−1.59923</text></svg>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>01 &nbsp; / &nbsp; 11</strong></footer></article><article id="s2"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Active perception &nbsp; / &nbsp; I · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>01 &nbsp; / &nbsp; 11</strong></footer></article><article id="s2"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Active perception &nbsp; / &nbsp; I · EN</div></header>
          <div class="papertext">
 <h2><span>02</span>What the receiver measures</h2>
 <p>In the model, direct pressure A and total boundary pressure P range from 0.50 to 0.85 in arbitrary units. The reflection coefficient is R = P/A − 1. The external target q = (P − 0.50)/0.35 lies in [0, 1]. In the main series with echoes we construct pairs with the same A and a difference of 0.5 in q. For the proof, we consider the full rectangle of allowed A and P.</p>
@@ -21,7 +21,7 @@
 <p>The reference signal is a single positive pulse at (0, 0). Its expected reading b + 2.4 g<sub>0</sub>A is identical for both objects in a pair. Repeating this shot even indefinitely cannot reveal their difference in P.</p>
 <p>In the supplied example, pulses at (0, 4), (1, 3) and (2, 1) all return their first echo at the same tick. Their contributions to c<sub>1</sub> have the same sign. For two objects with a common direct reading of 1.375, the second signal gives −0.717 and −1.599 without noise.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>02 &nbsp; / &nbsp; 11</strong></footer></article><article id="s3"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Active perception &nbsp; / &nbsp; I · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>02 &nbsp; / &nbsp; 11</strong></footer></article><article id="s3"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Active perception &nbsp; / &nbsp; I · EN</div></header>
          <div class="papertext">
 <h2><span>03</span>Choosing the second signal</h2>
 <p>The search uses 64 objects. For each, the program repeats the reference shot four times, measures the background with no pulses and probes all 30 positions once with each polarity. The background and 60 responses form a row of matrix Y. Initially, the description Z of each object consists of its four reference readings averaged together.</p>
@@ -33,7 +33,7 @@
 <p>Subtract the first column of E from each remaining column to form B. Take the four leading eigenvectors of B<sup>T</sup>B in both orientations. For each of these eight directions, choose the better polarity at each position, then keep up to two positive contributions per tick and the largest eight overall. This maximizes the linear score for that direction.</p>
 <p>Let u be the vector of 60 binary indicators encoding positions and polarities. Run the candidate with the largest ‖Bu‖², append its readings to Z and repeat the diagnostic. This search does not require the global optimum over all schedules.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>03 &nbsp; / &nbsp; 11</strong></footer></article><article id="s4"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Active perception &nbsp; / &nbsp; I · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>03 &nbsp; / &nbsp; 11</strong></footer></article><article id="s4"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Active perception &nbsp; / &nbsp; I · EN</div></header>
          <div class="papertext">
 <h2><span>04</span>Two tests of one measurement</h2>
 <p>Each of 12 random sets of objects had two receivers. The two results on a common set are dependent. We fixed the selected programs before revealing the q values. The acoustic model was developed separately. The designer of the search algorithm knew the switching constraints and assumed that pulse responses added together.</p>
@@ -45,7 +45,7 @@
 <p>Once action predictions are fixed and scored, we reveal q for the 64 search objects. We fit a separate regression on the selected readings, keeping the pulse schedule fixed. On 32 other objects we accept the calibration if mean absolute error (MAE) is at most 0.065 and at most two errors exceed 0.15. We report MAE on the same 128 fresh objects for every design, including rejected ones.</p>
 <p>Two controls separate the tasks. With a matched boundary P = A and the echo vanishes. In the other control, all echo responses stay the same but external labels are generated independently. This tests whether actions alone can establish what a reading means.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>04 &nbsp; / &nbsp; 11</strong></footer></article><article id="s5"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Active perception &nbsp; / &nbsp; I · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>04 &nbsp; / &nbsp; 11</strong></footer></article><article id="s5"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Active perception &nbsp; / &nbsp; I · EN</div></header>
          <div class="papertext">
 <h2><span>05</span>Comparison on 24 receivers</h2>
 <p>We report mean shots and pulses per new object, median NRMSE, mean MAE and the number of calibrations accepted out of 24. All methods have access to the same initial readings. Computational costs differ.</p>
@@ -62,7 +62,7 @@
 <p>When there was no reflection, synthesis retained the single shot in all 24 cases. With unrelated labels the action predictions matched those in the main series, yet all 24 designs failed the external check. This check required independent evidence.</p>
 <p>With echoes present, synthesis used 66 shots on each of 64 objects. These were four reference shots, 61 background and single-pulse probes, and one compound signal.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>05 &nbsp; / &nbsp; 11</strong></footer></article><article id="s6"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Active perception &nbsp; / &nbsp; I · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>05 &nbsp; / &nbsp; 11</strong></footer></article><article id="s6"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Active perception &nbsp; / &nbsp; I · EN</div></header>
          <div class="papertext">
 <h2><span>06</span>Two shots for exact recovery</h2>
 <p><strong>Claim.</strong> For every receiver in the two series, given known coefficients and η = 0, the minimum number of shots on a new object needed to determine P throughout the rectangle is two. We interpret the stored double-precision coefficients as exact rational numbers in a real-valued model.</p>
@@ -75,7 +75,7 @@
 <div class="eq">∂F/∂P = ρ (c<sub>1</sub> + 2 c<sub>2</sub> ρ R),   −7/17 ≤ R ≤ 7/10.</div>
 <p>The bracket is affine in R. Its values at both endpoints have the same strict sign for each of the 88 programs. Its minimum magnitude exceeds 1.910 in the first series and 1.702 in the second. For fixed A the second reading is strictly monotone in P. Together the readings determine P and q. With independently adjustable amplitudes one could set c₂ = 0 and c₀ = ρc₁ ≠ 0. Then F = c₀P and one shot suffices.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>06 &nbsp; / &nbsp; 11</strong></footer></article><article id="s7"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Active perception &nbsp; / &nbsp; I · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>06 &nbsp; / &nbsp; 11</strong></footer></article><article id="s7"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Active perception &nbsp; / &nbsp; I · EN</div></header>
          <div class="papertext">
 <h2><span>07</span>Measurement cost and stability</h2>
 <p>Let m be the minimum magnitude of the bracket in ∂F/∂P, and M the maximum of |∂F/∂A| for the second program. Both extrema occur at endpoints of the R interval. To compare two objects, first vary A at fixed P, then vary P. The direct measurement gives |ΔA| = |Δy<sub>0</sub>|/(2.4 g<sub>0</sub>). Substituting in the bound for the change in the second response gives</p>
@@ -86,7 +86,7 @@
 <div class="eq">2σ² [n + 2√(nx) + 2x],   x = ln(60/0.01).</div>
 <p>Under independent Gaussian noise the chance of keeping any completely inactive position on a panel is at most 0.01. Weak useful signals may be lost. On 64 fresh configurations 307 of 512 pulses remained and the ideal readings were unchanged. A cheaper rule selected just one pulse with the largest residual variance after linear regression on the direct reading. That pair of shots was also sufficient in all 64 cases.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>07 &nbsp; / &nbsp; 11</strong></footer></article><article id="s8"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Active perception &nbsp; / &nbsp; I · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>07 &nbsp; / &nbsp; 11</strong></footer></article><article id="s8"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Active perception &nbsp; / &nbsp; I · EN</div></header>
          <div class="papertext">
 <h2><span>08</span>When one shot suffices</h2>
 <p>After disclosing the receiver parameters, we separately tested the acceptance rule of Section 4. For c₂ = 0 let β = ρc₁ &gt; 0 and α = c₀ − β. Then F = αA + βP. Replace unknown A by the interval midpoint 0.675.</p>
@@ -95,7 +95,7 @@
 <p>All 24 original and all 64 follow-up receivers passed. Mean MAE on 128 objects was 0.006957 and 0.007312 respectively. Each receiver used the first noise row from stream 801. This method knows the parameters before choosing a signal. A ranking against a search without this information would be unfair.</p>
 <p>Even the exact minimum depends on the receiver. Outside these 88 examples, take d = (5, 1, 2, 3, 4), ρ = 13/16, g₀ = 117/128 and g₁ = 9/8. Two positive pulses at (0, 0) and (2, 1) in a single shot give c₀ = ρc₁ ≠ 0 and c₂ = 0.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>08 &nbsp; / &nbsp; 11</strong></footer></article><article id="s9"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Active perception &nbsp; / &nbsp; I · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>08 &nbsp; / &nbsp; 11</strong></footer></article><article id="s9"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Active perception &nbsp; / &nbsp; I · EN</div></header>
          <div class="papertext">
 <h2><span>09</span>What the predictor contributes</h2>
 <p>On the original 24 receivers, keep the probes, data and NRMSE denominator fixed. Change Q fits a regression on 1, a, b, a², ab, b² for readings a and b. Change S assumes that reversing polarity negates the contribution. Use half the difference between + and − responses and estimate the background by the grand mean of the panel. Neither change uses q.</p>
@@ -107,14 +107,14 @@
 </table>
 <p>With Q alone, single pulses beat original synthesis on 20 of 24 receivers. With both changes applied equally, they lost to synthesis on all 24. A change of predictor can change the conclusion about signal choice.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>09 &nbsp; / &nbsp; 11</strong></footer></article><article id="s10"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Active perception &nbsp; / &nbsp; I · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>09 &nbsp; / &nbsp; 11</strong></footer></article><article id="s10"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Active perception &nbsp; / &nbsp; I · EN</div></header>
          <div class="papertext">
 <h2><span>10</span>Replication and distinct actions</h2>
 <p>On 32 fresh pairs from the same mechanism, mean NRMSE with both changes was 0.04552 for single pulses, 0.04230 for the library and 0.04142 for synthesis. Single pulses beat original synthesis on 64 of 64 receivers and revised synthesis on 7 of 64. The known-parameter method passed on 64 of 64 with mean MAE 0.006583.</p>
 <p>Of the original 768 commands, 124 contributed nothing beyond baseline and 30 matched a selected action. Distinct triples (c₀, c₁, c₂) counted within each receiver summed to 604. Seed 945 gave the same second random program and a common library of 2,034 distinct codes in 2,048 draws.</p>
 <p>On 12 further pairs we retained 32 distinct nonzero triples per receiver, excluding the panel and selected probes. All methods used two shots and both changes. We drew eight new banks of 2,048 programs per receiver. Mean NRMSE was 0.29969 for the first random program, 0.03872 for the program maximizing ‖Bu‖², 0.03961 for synthesis and 0.04177 for single pulses. Averaged over the eight draws, the library beat synthesis on 10 of 24 receivers. These separate tests on a known mechanism establish no consistent advantage.</p>
 </div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>10 &nbsp; / &nbsp; 11</strong></footer></article><article id="s11"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Active perception &nbsp; / &nbsp; I · EN</div></header>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>10 &nbsp; / &nbsp; 11</strong></footer></article><article id="s11"><header><img src="assets/print.svg" width="145" alt="BOGOM OS"><div>Active perception &nbsp; / &nbsp; I · EN</div></header>
          <div class="papertext">
 <h2><span>11</span>How to verify the result</h2>
 <p>The kit contains 88 receiver configurations, pulse programs and 168 score rows. <strong>verify.py</strong> uses exact fractions for the bounds and recalculates the example and table. With NumPy, <strong>replay.py</strong> repeats the original experiment and <strong>controls.py</strong> runs the additional tests.</p>
@@ -127,5 +127,5 @@
 <p>[4] R. Gao et al. <a href="https://arxiv.org/abs/2005.01616">VisualEchoes</a>. arXiv:2005.01616, 2020.</p>
 <p>[5] B. Laurent, P. Massart. <a href="https://doi.org/10.1214/aos/1015957395">Adaptive Estimation of a Quadratic Functional by Model Selection</a>. Annals of Statistics 28, 1302–1338, 2000, Lemma 1.</p>
 <p>[6] J. Spainhour, K. Smart, S. Becker, N. Bottenus. <a href="https://doi.org/10.1088/1361-6560/ad5249">Optimization of array encoding for ultrasound imaging</a>. Physics in Medicine &amp; Biology 69(12), 2024.</p>
-<p class="declaration">Research questions, directions and criteria by Andrey Viktorovich Kuznetsov. Models, proofs, code, computations, analysis, checks and writing by ChatGPT (OpenAI) and AI agents. Working draft without independent human review.</p></div>
-         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0-rc4.1</span><strong>11 &nbsp; / &nbsp; 11</strong></footer></article></main></body></html>
+<p class="declaration">Research questions, directions and criteria by Andrey Viktorovich Kuznetsov. Models, proofs, code, computations, analysis, checks and writing by ChatGPT (OpenAI) and AI agents. Public working paper. Independent human review is pending.</p></div>
+         <footer><span>BOGOM Research &nbsp; / &nbsp; 1.0.0</span><strong>11 &nbsp; / &nbsp; 11</strong></footer></article></main></body></html>
