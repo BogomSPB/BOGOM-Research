@@ -1,0 +1,23 @@
+cff-version: "1.2.0"
+message: >-
+  Cite this entry for the verification software and synthetic data.
+  To cite one of the four working papers, choose its language entry
+  in references.bib.
+type: software
+title: "BOGOM Research 01 — Verification software and synthetic data"
+authors:
+  - name: "BOGOM Research"
+version: "1.0.0"
+date-released: "2027-01-01"
+commit: "828b2740e50cbfaf45aa3ad69d923653540a4bd3"
+repository-code: "https://github.com/BogomSPB/BOGOM-Research"
+url: "https://github.com/BogomSPB/BOGOM-Research/releases/tag/v1.0.0"
+abstract: >-
+  Verification programs, synthetic data and generators for the first
+  BOGOM Research collection. Andrey Viktorovich Kuznetsov
+  (https://orcid.org/0009-0006-2369-7949) conceived the project and
+  defined the research questions, directions and evaluation criteria.
+  ChatGPT (OpenAI) and AI agents developed the models, proofs and software,
+  performed the computational experiments and cross-checks, and wrote the
+  manuscripts. BOGOM Research identifies the project. Individual papers
+  have separate citation records in English and Russian.
