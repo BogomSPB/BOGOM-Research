@@ -2,7 +2,7 @@
 
 # BOGOM Research
 
-[По-русски](README.ru.md) · [BOGOM OS](https://github.com/BogomSPB/BOGOM-OS) · [Download the release (ZIP)](https://github.com/BogomSPB/BOGOM-Research/releases/download/v1.0.0/BOGOM-Research-v1.0.0.zip)
+[По-русски](README.ru.md) · [BOGOM OS](https://github.com/BogomSPB/BOGOM-OS) · [Download the release (ZIP)](https://github.com/BogomSPB/BOGOM-Research/releases/download/v1.0.0/BOGOM-Research-v1.0.0.zip) · [Support](https://bogom.org/support/)
 
 Our goal is to create an artificial mind. How could it catch a mistake when its sensors report exactly what it expects?
 
@@ -96,5 +96,11 @@ For an individual paper, choose its **BibTeX** link. Each file has entries for b
 These are public working papers. Independent human peer review is pending.
 
 Found an error or a counterexample? [Email us](mailto:bogom@vk.com?subject=BOGOM%20Research) with the paper number, version and the relevant proof step or command that produced a different result.
+
+## Support BOGOM Research
+
+Donations help us rent servers to run new experiments and reproduce our results.
+
+**[Support the project](https://bogom.org/support/)**
 
 [Version history](CHANGELOG.md) · [Texts and data, CC BY 4.0](https://github.com/BogomSPB/BOGOM-Research/blob/v1.0.0/NOTICE.md) · [Verification code, MIT](https://github.com/BogomSPB/BOGOM-Research/blob/v1.0.0/LICENSES/MIT.txt)

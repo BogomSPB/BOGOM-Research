@@ -2,7 +2,7 @@
 
 # BOGOM Research
 
-[English](README.md) · [BOGOM OS](https://github.com/BogomSPB/BOGOM-OS) · [Скачать выпуск (ZIP)](https://github.com/BogomSPB/BOGOM-Research/releases/download/v1.0.0/BOGOM-Research-v1.0.0.zip)
+[English](README.md) · [BOGOM OS](https://github.com/BogomSPB/BOGOM-OS) · [Скачать выпуск (ZIP)](https://github.com/BogomSPB/BOGOM-Research/releases/download/v1.0.0/BOGOM-Research-v1.0.0.zip) · [Поддержать](https://bogom.org/ru/support/)
 
 Мы создаём искусственный разум. Как он сможет заметить собственную ошибку, если показания датчиков совпадают с его прогнозом?
 
@@ -96,5 +96,11 @@ python3 -IB papers/model/verify.py
 Это открытые рабочие рукописи. Независимая экспертиза человеком пока не проводилась.
 
 Нашли ошибку или контрпример? [Напишите нам](mailto:bogom@vk.com?subject=BOGOM%20Research). Укажите номер работы, версию и место в доказательстве или команду, на которой разошлись результаты.
+
+## Поддержать исследования BOGOM
+
+Пожертвования помогают нам арендовать серверы для новых экспериментов и проверки воспроизводимости результатов.
+
+**[Поддержать проект](https://bogom.org/ru/support/)**
 
 [История выпусков](CHANGELOG.md) · [Тексты и данные, CC BY 4.0](https://github.com/BogomSPB/BOGOM-Research/blob/v1.0.0/NOTICE.md) · [Проверочные программы, MIT](https://github.com/BogomSPB/BOGOM-Research/blob/v1.0.0/LICENSES/MIT.txt)
